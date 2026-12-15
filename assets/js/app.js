@@ -651,7 +651,7 @@
           ["the", "Thẻ thuật ngữ Chăm", "48 thẻ lật: Ahiér, Awal, Kut, klaong, patrip, Homkar và các thuật ngữ cần thuộc."],
           ["nien-bieu", "Niên biểu tổng hợp", "31 mốc, từ văn minh sông Ấn đến việc sáp nhập tỉnh năm 2025."],
           ["dem-truoc", "Đêm trước ngày thi", "Khung trả lời 6 bước, 12 con số phải thuộc, tóm tắt cả môn."],
-          ["nguon", "Tài liệu tham khảo", "Danh mục APA 7 của bài ôn."],
+          ["nguon", "Tài liệu tham khảo", "Danh mục APA 7 và những chỗ web đã hiệu chỉnh so với bài ôn, kèm căn cứ."],
         ]
           .map(([k, h, p]) => `<a class="tool" href="#/${k}"><div><h3 class="d-3">${h}</h3><p>${p}</p></div>${I.arrow}</a>`)
           .join("")}
@@ -659,7 +659,7 @@
     </div></section>
     <section class="colophon"><div class="wrap-wide">
       <h2 class="d-3">Về trang ôn tập này</h2>
-      <p>Nội dung lấy từ bài ôn tập hoàn chỉnh môn Hindu giáo ở Việt Nam (${D.meta.term}), cập nhật ngày ${D.meta.updated}. “Thầy Món” trong bài là giảng viên ${D.meta.lecturer}. Phần Hiểu, Nhớ, 50 câu tự kiểm tra, thuật ngữ, niên biểu và tài liệu tham khảo lấy nguyên văn từ bài ôn; thuật ngữ Phạn, Chăm giữ đúng cách viết của bài ôn. Phần Chuyện đầu mỗi chủ đề là tình huống minh họa để dẫn vào bài: chỉ dùng dữ kiện có trong bài ôn, không gán lời nói hay việc làm hư cấu cho nhân vật lịch sử.</p>
+      <p>Nội dung lấy từ bài ôn tập hoàn chỉnh môn Hindu giáo ở Việt Nam (${D.meta.term}), cập nhật ngày ${D.meta.updated}. “Thầy Món” trong bài là giảng viên ${D.meta.lecturer}. Phần Hiểu, Nhớ, 50 câu tự kiểm tra, thuật ngữ, niên biểu và tài liệu tham khảo lấy nguyên văn từ bài ôn, trừ ${D.hieuChinh.length} chỗ đã hiệu chỉnh sau khi đối chiếu với tài liệu môn học (liệt kê kèm căn cứ ở trang Tài liệu tham khảo). Thuật ngữ Phạn, Chăm giữ cách viết của bài ôn; chỉ chỗ nào bài ôn viết hai kiểu mới được thống nhất. Phần Chuyện đầu mỗi chủ đề là tình huống minh họa để dẫn vào bài: chỉ dùng dữ kiện có trong bài ôn, không gán lời nói hay việc làm hư cấu cho nhân vật lịch sử.</p>
       ${D.howto.filter((b) => b.t === "p" && /Về nguồn|Về địa danh/.test(strip(b.h))).map((b) => `<p>${b.h}</p>`).join("")}
       <p>Tiến độ học chỉ lưu trong trình duyệt trên máy này. <button class="btn btn-sm btn-vien" data-act="wipe" style="margin-left:.4rem">${I.reset}Xóa tiến độ</button></p>
     </div></section>`;
@@ -799,9 +799,21 @@
   /* ---------- Trang: tài liệu ---------- */
   const refsView = () => `<header class="f-muc page-h"><div class="wrap">
       <h1 class="d-2">Tài liệu tham khảo</h1>
-      <p>Danh mục APA 7 trong bài ôn tập. Bài ưu tiên quan điểm của thầy Trương Văn Món, rồi bổ sung bằng các nhà nghiên cứu khác.</p>
+      <p>Danh mục APA 7 của bài ôn tập, bổ sung đủ mục cho những nguồn bài ôn có nhắc. Bài ưu tiên quan điểm của thầy Trương Văn Món, rồi bổ sung bằng các nhà nghiên cứu khác. Cuối trang là ${D.hieuChinh.length} chỗ web đã hiệu chỉnh so với bài ôn.</p>
     </div></header>
-    <div class="wrap"><ul class="refs" style="margin-top:var(--s-6)">${D.refs.map((r) => `<li>${r}</li>`).join("")}</ul></div>`;
+    <div class="wrap"><ul class="refs" style="margin-top:var(--s-6)">${D.refs.map((r) => `<li>${r}</li>`).join("")}</ul></div>
+    <section class="wrap hc-wrap" aria-labelledby="hc-h">
+      <h2 class="d-3" id="hc-h">Những chỗ đã hiệu chỉnh so với bài ôn</h2>
+      <p class="hc-lead">Khi đối chiếu bài ôn với tài liệu môn học, những chỗ dưới đây bị lệch, mâu thuẫn với chỗ khác trong bài ôn, hoặc chưa ghi đủ nguồn. Web theo nguồn đáng tin nhất tìm được, ưu tiên sách và bài của thầy Món. Khi đi thi, ý nào là quan điểm riêng của thầy thì cứ nêu đúng như thầy viết.</p>
+      <ol class="hc">${D.hieuChinh
+        .map(
+          (h) => `<li><h3 class="hc-muc">${h.muc}</h3><dl>
+          <dt>Bài ôn ghi</dt><dd>${h.cu}</dd>
+          <dt>Web nay ghi</dt><dd>${h.moi}</dd>
+          <dt>Căn cứ</dt><dd>${h.nguon}</dd></dl></li>`
+        )
+        .join("")}</ol>
+    </section>`;
 
   const notFound = () => `<header class="f-muc page-h"><div class="wrap"><h1 class="d-2">Không có trang này</h1><p>Đường dẫn có thể đã gõ sai.</p><p style="margin-top:var(--s-5)"><a class="btn btn-da" href="#/">Về trang đầu${I.arrow}</a></p></div></header>`;
 

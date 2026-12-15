@@ -24,7 +24,7 @@ window.STORIES = {
       short: "Tổng quan về Ấn Độ",
       story: [
         "Hãy hình dung tuyến thương mại biển qua vịnh Bengal, nối Ấn Độ với Đông Nam Á. Bài ôn ghi: thương nhân đi cùng tu sĩ; trên thuyền buôn có tu sĩ Bà-la-môn và tăng sĩ Phật giáo lo cúng tế cầu an, và họ truyền đạo ở những nơi thuyền đợi gió mùa.",
-        "Theo đường ấy, Ấn Độ gửi sang một “gói văn hóa”: chữ Phạn, sử thi, tôn giáo, mô hình vương quyền. Theo Le Thi Hang Nga (2020), các vương quốc Ấn hóa sớm nhất ngoài Ấn Độ, Phù Nam và Champa, nằm trên đất Việt Nam ngày nay.",
+        "Theo đường ấy, Ấn Độ gửi sang một “gói văn hóa”: chữ Phạn, sử thi, tôn giáo, mô hình vương quyền. Theo Le Thi Hang Nga (2020), Hindu giáo đến vùng đất Việt Nam ngày nay khoảng thế kỷ I SCN, và dấu ấn của nó còn thấy trong các nền văn hóa Phù Nam, Óc Eo, Champa.",
       ],
       hook: "Đất nước bên kia vịnh Bengal có gì về địa lý, lịch sử, tôn giáo, để đủ sức gửi sang Champa cả tôn giáo, chữ viết lẫn sử thi?",
       fig: {
@@ -66,7 +66,7 @@ window.STORIES = {
       ],
       hook: "Hindu giáo vào Champa bằng con đường nào, khi nào, và vì sao chỉ phủ lên tầng trên của xã hội?",
       fig: { type: "timeline-lead", title: "Các mốc lịch sử Champa" },
-      docThem: "Maspero (1928); Nguyễn Văn Quý (2024); Trương Văn Món (2023), tham luận, mục 3.2.3; Trần Kỳ Phương &amp; Nakamura (2008).",
+      docThem: "Maspero (1928); Nguyễn Văn Quý (2024); Trương Văn Món (2023b), tham luận, mục 3.2.3; Trần Kỳ Phương &amp; Nakamura (2008).",
     },
     4: {
       short: "Đền tháp và hệ thống thần linh",
@@ -112,7 +112,7 @@ window.STORIES = {
           { t: "Thờ cả Allah ở thánh đường", b: 1 },
         ],
       },
-      docThem: "Vũ Thị Thu Hà &amp; Đổng Thành Danh (2022); Trương Văn Món (2022); Trương Văn Món (2023), <em>Văn hóa - Lịch sử Champa</em>, tập III, tr. 27-51 (rất nên đọc).",
+      docThem: "Vũ Thị Thu Hà &amp; Đổng Thành Danh (2022); Trương Văn Món (2022); Trương Văn Món (2023a), <em>Văn hóa - Lịch sử Champa</em>, tập III, tr. 27-51 (rất nên đọc).",
     },
     6: {
       short: "Tu sĩ Po Adhia, Basaih",
@@ -134,7 +134,7 @@ window.STORIES = {
         ],
         note: "Điều kiện: nam giới Ahiér, nối nghiệp cha, có vợ con, thông thạo chữ Chăm và kinh kệ; các lễ tôn chức tốn kém (trung bình từ 50 triệu đồng, kéo dài 2-10 ngày). Các tác giả chia cấp bậc khác nhau: xem bảng ở phần Hiểu.",
       },
-      docThem: "Đổng Thành Danh (2017); Trương Văn Món (2017); Đổng Văn Dinh (2021); Đổng Thành Danh &amp; Hoàng Văn Chung (2022).",
+      docThem: "Đổng Thành Danh (2017a); Trương Văn Món (2017); Đổng Văn Dinh (2021); Đổng Thành Danh &amp; Hoàng Văn Chung (2022).",
     },
     7: {
       short: "Lịch Saka và lịch Chăm",
@@ -176,7 +176,7 @@ window.STORIES = {
         type: "steps",
         title: "Ba thời kỳ chữ viết gốc Phạn",
         steps: [
-          { k: "Cổ đại", name: "Bia đá", text: "Chữ Phạn và Chăm cổ. Võ Cạnh là bia chữ Phạn cổ nhất Đông Nam Á; Đông Yên Châu là văn bản tiếng Chăm cổ đầu tiên." },
+          { k: "Cổ đại", name: "Bia đá", text: "Chữ Phạn và Chăm cổ. Võ Cạnh là bia chữ Phạn sớm nhất tìm thấy ở Champa (niên đại còn tranh luận); Đông Yên Châu là văn bản tiếng Chăm cổ đầu tiên." },
           { k: "Trung đại", name: "Lá buông, giấy", text: "Akhar Rik (chữ thiêng, viết bùa chú), Akhar Yok (chữ “bí ẩn”), Akhar Tuer (chữ “treo”, viết tắt)." },
           { k: "Hiện đại", name: "Giấy", text: "Akhar Thrah, chữ phổ thông; xuất hiện lần đầu trên bia Po Romé (thế kỷ XVII)." },
         ],
@@ -187,7 +187,7 @@ window.STORIES = {
       short: "Nghi lễ vòng đời",
       story: [
         "Bốn ngày tang lễ của người Chăm Ahiér được dựng như một lần thai nghén. Rạp tang có hình người phụ nữ mang thai nằm ngửa; thi hài trong rạp là thai nhi. Ba bộ ông táo là chín hòn đá, chín tháng.",
-        "Sáng thứ tư, người ta đập vỡ một ông táo cho thêm “10 ngày”. Giữa đường, giàn khiêng xoay đầu: thai nhi trở dạ. Lửa bén giàn thiêu là lúc lọt lòng. Người Chăm tiễn người chết bằng cách cho họ được sinh ra một lần nữa.",
+        "Sáng ngày thứ tư của tang lễ, người ta đập vỡ một ông táo cho thêm “10 ngày”. Giữa đường, giàn khiêng xoay đầu: thai nhi trở dạ. Lửa bén giàn thiêu là lúc lọt lòng. Người Chăm tiễn người chết bằng cách cho họ được sinh ra một lần nữa.",
       ],
       hook: "Trong cả vòng đời người Chăm Ahiér, vì sao tang lễ là nghi lễ giữ nhiều yếu tố Bàlamôn nhất?",
       fig: { type: "rebirth", title: "Tang lễ là một lần sinh lại" },
@@ -221,7 +221,7 @@ window.STORIES = {
           { t: "Tu sĩ Basaih", b: 0 },
           { t: "Tu sĩ Po Acar", b: 1 },
           { t: "Thần cũ (yang klak)", b: 0 },
-          { t: "Thần mới (yang birau)", b: 1 },
+          { t: "Thần mới (yang biruw)", b: 1 },
           { t: "Chủ trì lễ Katê", b: 0 },
           { t: "Chủ trì lễ Ramawan", b: 1 },
           { t: "Thờ ở tháp (bimong)", b: 0 },
@@ -230,7 +230,7 @@ window.STORIES = {
           { t: "Áo tu sĩ cổ tròn", b: 1 },
         ],
       },
-      docThem: "Trương Văn Món (2023), tham luận (bài tổng quan quan trọng nhất của môn, nên đọc trọn); Đổng Thành Danh (2020); Nguyễn Bình &amp; Đỗ Duy Hưng (2022); Trương Văn Món, tập 4; Durant (2004) <em>Lịch sử văn minh Ả Rập</em>.",
+      docThem: "Trương Văn Món (2023b), tham luận (bài tổng quan quan trọng nhất của môn, nên đọc trọn); Đổng Thành Danh (2020); Nguyễn Bình &amp; Đỗ Duy Hưng (2022); Trương Văn Món, <em>Văn hóa - Lịch sử Champa</em>, tập IV (bản thảo, phần Islam ở Champa); Durant, <em>Lịch sử văn minh Ả Rập</em> (Nguyễn Hiến Lê dịch).",
     },
     13: {
       short: "Po Ina Nagar, tháp Bà Nha Trang",

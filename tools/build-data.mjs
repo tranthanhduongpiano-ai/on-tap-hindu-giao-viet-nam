@@ -3,6 +3,7 @@
 //   python tools/docx2json.py "<file ôn tập>.docx" blocks.json
 //   node tools/build-data.mjs blocks.json assets/js/data.js
 import { readFileSync, writeFileSync } from "node:fs";
+import { HIEU_CHINH, REF_BO, REF_THEM } from "./hieu-chinh.mjs";
 
 const [, , inFile, outFile] = process.argv;
 const blocks = JSON.parse(readFileSync(inFile, "utf8"));
@@ -142,7 +143,42 @@ const meta = {
 
 for (const t of topics) delete t.taiLieu;
 for (let i = 0; i < refs.length; i++) refs[i] = refs[i].replace(/\s*\(có sẵn trong thư mục\)/, "");
-const data = { meta, howto, partA, topics, quiz: { intro: intro ? intro.h : "", qs }, glossary, timeline, partE, refs };
+const refsDu = refs.filter((r) => !REF_BO.test(r)).concat(REF_THEM);
+const chuThuong = (r) => r.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&");
+const data = { meta, howto, partA, topics, quiz: { intro: intro ? intro.h : "", qs }, glossary, timeline, partE, refs: refsDu };
+
+// Hiệu chỉnh so với bài ôn (xem tools/hieu-chinh.mjs); mỗi chuỗi cũ phải có mặt ít nhất một lần
+function apDung(o, cu, moi, dem) {
+  if (typeof o === "string") {
+    const n = o.split(cu).length - 1;
+    dem.n += n;
+    return n ? o.split(cu).join(moi) : o;
+  }
+  if (Array.isArray(o)) return o.map((x) => apDung(x, cu, moi, dem));
+  if (o && typeof o === "object") {
+    for (const k of Object.keys(o)) o[k] = apDung(o[k], cu, moi, dem);
+    return o;
+  }
+  return o;
+}
+for (const h of HIEU_CHINH) {
+  for (const [cu, moi] of h.sua) {
+    const dem = { n: 0 };
+    for (const k of Object.keys(data)) data[k] = apDung(data[k], cu, moi, dem);
+    if (!dem.n) {
+      console.error("Hiệu chỉnh không khớp chỗ nào:", h.muc, "|", cu);
+      process.exit(1);
+    }
+  }
+}
+// APA 7: xếp theo tên tác giả; một tác giả đứng trước nhóm tác giả mở đầu bằng chính người đó
+const tacGia = (r) => chuThuong(r).replace(/[.,]?\s*\((?:Eds?\.|Chủ biên)\).*$|[.,]?\s*\(\d{4}.*$/, "");
+data.refs.sort((a, b) => {
+  const x = tacGia(a), y = tacGia(b);
+  if (x !== y && (y.startsWith(x) || x.startsWith(y))) return x.length - y.length;
+  return x.localeCompare(y, "vi") || chuThuong(a).localeCompare(chuThuong(b), "vi");
+});
+data.hieuChinh = HIEU_CHINH.map(({ muc, cu, moi, nguon }) => ({ muc, cu, moi, nguon }));
 
 // Kiểm tra: không còn ngoặc thẳng hay gạch dài trong chữ hiển thị
 const all = JSON.stringify(data).replace(/<[^>]+>/g, "");
