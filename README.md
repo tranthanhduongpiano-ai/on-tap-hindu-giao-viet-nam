@@ -21,3 +21,5 @@ Tiến độ học (bài đã xong, kết quả tự chấm) chỉ lưu trong tr
 - `tools/`: công cụ chuyển file Word thành `data.js`.
 
 Trang là web tĩnh, không cần cài đặt hay build; mở bằng GitHub Pages hoặc bất kỳ máy chủ web tĩnh nào.
+
+Khi sửa CSS hoặc JS, tăng số `?v=` ở các đường dẫn trong `index.html` để trình duyệt lấy bản mới thay vì bản cũ còn lưu tạm.
