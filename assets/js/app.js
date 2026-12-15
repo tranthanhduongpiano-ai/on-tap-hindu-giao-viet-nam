@@ -952,7 +952,12 @@
     };
     if (document.startViewTransition && !RM.matches && document.visibilityState === "visible") {
       const vt = document.startViewTransition(run);
-      setTimeout(() => vt.skipTransition(), 1200);
+      const quiet = () => {};
+      vt.ready.catch(quiet);
+      vt.updateCallbackDone.catch(quiet);
+      let over = false;
+      vt.finished.catch(quiet).finally(() => (over = true));
+      setTimeout(() => over || vt.skipTransition(), 1200);
     }
     else {
       run();
