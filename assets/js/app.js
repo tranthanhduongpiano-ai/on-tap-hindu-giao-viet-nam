@@ -119,9 +119,9 @@
 
   const storyHTML = (s) => `
     <div class="beat" style="padding-top:var(--s-6)">
-      ${beatHead("Chuyện", "tình huống dẫn vào vấn đề")}
+      ${beatHead("Chuyện", "tình huống minh họa dẫn vào vấn đề")}
       <div class="story">${s.story.map((p) => `<p>${p}</p>`).join("")}</div>
-      <p class="prov">${I.note}Dựng lại từ chính dữ kiện trong bài ôn tập, không thêm dữ kiện mới.</p>
+      <p class="prov">${I.note}Tình huống minh họa, chỉ dùng dữ kiện có trong bài ôn tập. Kiến thức để học và trả lời thi nằm ở phần Hiểu và Nhớ.</p>
       <div class="hook"><p class="hook-h">Câu hỏi đặt ra</p><p>${s.hook}</p></div>
     </div>`;
 
@@ -659,7 +659,7 @@
     </div></section>
     <section class="colophon"><div class="wrap-wide">
       <h2 class="d-3">Về trang ôn tập này</h2>
-      <p>Nội dung lấy từ bài ôn tập hoàn chỉnh môn Hindu giáo ở Việt Nam (${D.meta.term}), cập nhật ngày ${D.meta.updated}. “Thầy Món” trong bài là giảng viên ${D.meta.lecturer}. Phần chuyện mở đầu mỗi chủ đề được dựng lại từ chính dữ kiện trong bài ôn, không thêm dữ kiện mới.</p>
+      <p>Nội dung lấy từ bài ôn tập hoàn chỉnh môn Hindu giáo ở Việt Nam (${D.meta.term}), cập nhật ngày ${D.meta.updated}. “Thầy Món” trong bài là giảng viên ${D.meta.lecturer}. Phần Hiểu, Nhớ, 50 câu tự kiểm tra, thuật ngữ, niên biểu và tài liệu tham khảo lấy nguyên văn từ bài ôn; thuật ngữ Phạn, Chăm giữ đúng cách viết của bài ôn. Phần Chuyện đầu mỗi chủ đề là tình huống minh họa để dẫn vào bài: chỉ dùng dữ kiện có trong bài ôn, không gán lời nói hay việc làm hư cấu cho nhân vật lịch sử.</p>
       ${D.howto.filter((b) => b.t === "p" && /Về nguồn|Về địa danh/.test(strip(b.h))).map((b) => `<p>${b.h}</p>`).join("")}
       <p>Tiến độ học chỉ lưu trong trình duyệt trên máy này. <button class="btn btn-sm btn-vien" data-act="wipe" style="margin-left:.4rem">${I.reset}Xóa tiến độ</button></p>
     </div></section>`;
@@ -784,7 +784,7 @@
     const lis = D.partE.filter((b) => b.t === "li");
     return `<header class="f-muc page-h"><div class="wrap">
       <h1 class="d-2">Đêm trước ngày thi</h1>
-      <p>Tóm tắt cả môn trong một trang. Đọc đêm trước và sáng hôm thi.</p>
+      <p>Phần E của bài ôn: tóm tắt cả môn để đọc đêm trước và sáng hôm thi.</p>
     </div></header>
     <div class="wrap night">
       <h2 class="d-3" style="margin-bottom:var(--s-4)">Khung trả lời mọi câu</h2>

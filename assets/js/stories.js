@@ -1,10 +1,10 @@
-// Phần kể chuyện và hình tương tác cho từng chủ đề.
-// Mọi dữ kiện trong đây lấy từ bài ôn tập hoàn chỉnh (cập nhật 27/10/2026).
+// Tình huống minh họa (phần Chuyện) và hình tương tác cho từng chủ đề.
+// Chỉ dùng dữ kiện có trong bài ôn tập hoàn chỉnh (cập nhật 27/10/2026).
 window.STORIES = {
   a: {
     short: "Khung xương của môn học",
     story: [
-      "Ở Việt Nam, bốn nhóm người cùng gọi mình là Chăm. Nhóm Jat chỉ theo tín ngưỡng bản địa, thờ tổ tiên và đa thần. Nhóm Ahiér hỏa táng người chết, kiêng thịt bò, thờ cả Shiva lẫn Allah. Nhóm Bani/Awal chôn cất, kiêng thịt heo, mộ quay về hướng Tây. Nhóm Chăm Islam cầu nguyện năm lần mỗi ngày theo Islam Sunni chính thống.",
+      "Ở Việt Nam, bốn nhóm người cùng gọi mình là Chăm. Nhóm Jat chỉ theo tín ngưỡng bản địa, thờ tổ tiên và đa thần. Nhóm Ahiér hỏa táng người chết, kiêng thịt bò và thịt heo, thờ cả Shiva lẫn Allah. Nhóm Bani/Awal chôn cất, kiêng thịt heo, mộ quay về hướng Tây. Nhóm Chăm Islam cầu nguyện năm lần mỗi ngày theo Islam Sunni chính thống.",
       "Cùng một dân tộc mà bốn cách sống đạo. Muốn hiểu vì sao, phải nhìn tôn giáo Chăm như một ngôi tháp được xây qua nhiều đời: mỗi đời trát thêm một lớp, không ai đập lớp cũ.",
     ],
     hook: "Đạo Ahiér, đạo Bani là tín ngưỡng dân gian hay tôn giáo, và năm ý nào xuyên suốt mọi câu hỏi của môn?",
@@ -23,8 +23,8 @@ window.STORIES = {
     1: {
       short: "Tổng quan về Ấn Độ",
       story: [
-        "Một chiếc thuyền buôn rời bờ vịnh Bengal, theo con đường biển sang Đông Nam Á. Trên thuyền có thương nhân, và đi cùng họ là tu sĩ lo việc cúng tế cầu an.",
-        "Ở những bến thuyền phải nằm chờ gió mùa, họ để lại một “gói văn hóa”: chữ Phạn, sử thi, tôn giáo, mô hình vương quyền. Những vương quốc Ấn hóa sớm nhất ngoài Ấn Độ, Phù Nam và Champa, nằm ngay trên đất Việt Nam ngày nay.",
+        "Hãy hình dung tuyến thương mại biển qua vịnh Bengal, nối Ấn Độ với Đông Nam Á. Bài ôn ghi: thương nhân đi cùng tu sĩ; trên thuyền buôn có tu sĩ Bà-la-môn và tăng sĩ Phật giáo lo cúng tế cầu an, và họ truyền đạo ở những nơi thuyền đợi gió mùa.",
+        "Theo đường ấy, Ấn Độ gửi sang một “gói văn hóa”: chữ Phạn, sử thi, tôn giáo, mô hình vương quyền. Theo Le Thi Hang Nga (2020), các vương quốc Ấn hóa sớm nhất ngoài Ấn Độ, Phù Nam và Champa, nằm trên đất Việt Nam ngày nay.",
       ],
       hook: "Đất nước bên kia vịnh Bengal có gì về địa lý, lịch sử, tôn giáo, để đủ sức gửi sang Champa cả tôn giáo, chữ viết lẫn sử thi?",
       fig: {
@@ -41,9 +41,9 @@ window.STORIES = {
     2: {
       short: "Veda, Bàlamôn, Hindu và Phật giáo",
       story: [
-        "Bên đống lửa tế, một tu sĩ Bà-la-môn đọc những câu kinh mà truyền thống tin là Śruti, “điều được nghe”, không do người viết ra. Ngọn lửa ấy là thần Agni.",
-        "Rồi một người xuất thân đẳng cấp Kshatriya đứng lên bác thẩm quyền của chính bộ kinh đó, phê phán việc giết vật để tế và đẳng cấp do sinh ra. Về sau, Hindu giáo lại coi chính người ấy, Đức Phật, là một hóa thân của Vishnu.",
-        "Còn ở Champa, thần lửa Agni có tên mới là Yang Apui, và lớp Veda vẫn sống trong kinh của thầy Basaih.",
+        "Kinh Veda được coi là Śruti, “điều được nghe”, thiên khải, không do người viết ra. Trung tâm của Veda giáo là tế lửa, và thần lửa là Agni.",
+        "Đức Phật Gautama (thế kỷ V TCN), xuất thân đẳng cấp Kshatriya, lập ra một con đường khác: Phật giáo bác thẩm quyền Veda, phê phán tế lễ giết vật và đẳng cấp do sinh ra. Về sau, Hindu giáo lại “thu nạp” bằng cách coi Đức Phật là một hóa thân của Vishnu.",
+        "Còn ở người Chăm hôm nay, thần lửa Agni thành Yang Apui, và lớp Veda vẫn còn sống trong kinh của thầy Basaih.",
       ],
       hook: "Bốn truyền thống này nối nhau thế nào: ai kế thừa ai, ai phản biện ai, ai thu nạp lại ai?",
       fig: {
@@ -61,18 +61,18 @@ window.STORIES = {
     3: {
       short: "Champa và sự du nhập Hindu giáo",
       story: [
-        "Năm 658, trên một tấm bia ở Mỹ Sơn và một tấm ở Đồng Dương, người ta khắc tên một vương quốc: Nagara Campa. Sử Trung Hoa trước đó gọi vùng đất này là Lâm Ấp, rồi Hoàn Vương; từ thế kỷ IX gọi là Chiêm Thành.",
-        "Trong đền ở Mỹ Sơn, linga mang tên vua ghép với tên thần: Bhadreśvara là Bhadravarman cộng Īśvara. Vua mặc “bộ triều phục” may theo khuôn Ấn Độ khi lên ngôi, khi dựng tháp, khi khắc bia. Dân làng thì vẫn giữ tín ngưỡng của mình.",
+        "Năm 658, tên “Nagara Campa” lần đầu xuất hiện trên bia Mỹ Sơn và Đồng Dương. Sử Trung Hoa gọi vùng đất này là Lâm Ấp (thế kỷ II-VIII), Hoàn Vương (thế kỷ VIII-IX), từ thế kỷ IX gọi là Chiêm Thành.",
+        "Trong đền ở Mỹ Sơn, linga mang tên vua ghép với tên thần: Bhadreśvara là Bhadravarman cộng Īśvara. Bài ôn ví Hindu giáo đến Champa như một “bộ triều phục” may theo khuôn Ấn Độ: vua mặc khi lên ngôi, khi dựng tháp, khi khắc bia; dân làng vẫn mặc áo vải thường.",
       ],
       hook: "Hindu giáo vào Champa bằng con đường nào, khi nào, và vì sao chỉ phủ lên tầng trên của xã hội?",
-      fig: { type: "timeline-lead", title: "10 mốc lịch sử Champa" },
+      fig: { type: "timeline-lead", title: "Các mốc lịch sử Champa" },
       docThem: "Maspero (1928); Nguyễn Văn Quý (2024); Trương Văn Món (2023), tham luận, mục 3.2.3; Trần Kỳ Phương &amp; Nakamura (2008).",
     },
     4: {
       short: "Đền tháp và hệ thống thần linh",
       story: [
         "Bước qua gopura, tháp cổng. Đi tiếp qua mandapa, tiền sảnh. Trước mặt là kalan, tháp chính, cửa nhìn về phía mặt trời mọc. Ngôi tháp vuông nhiều tầng thu nhỏ dần lên cao: đó là núi Meru, nơi thần ngự.",
-        "Lòng tháp tối. Ở giữa là bệ yoni - linga có rãnh thoát nước thiêng. Ở Po Klaong Garai, linga khắc mặt vua. Ở Po Romé, tượng vua nhiều tay ngồi trên yoni lại đội mũ ống kiểu mũ Fez của Islam. Và tháp chỉ mở cửa trong vài lễ lớn mỗi năm.",
+        "Lòng tháp tối. Ở giữa là bệ yoni - linga có rãnh thoát nước thiêng. Ở Po Klaong Garai, linga khắc mặt vua. Ở Po Romé, tượng vua nhiều tay trên yoni lại đội mũ ống kiểu mũ Fez của Islam. Tháp chỉ mở cửa trong vài lễ lớn mỗi năm.",
       ],
       hook: "Một ngôi tháp gạch được dựng theo ý niệm gì, và các vị thần Ấn Độ đã đổi tên, đổi vai ra sao khi về với người Chăm?",
       fig: {
@@ -91,7 +91,7 @@ window.STORIES = {
       short: "Giáo lý, niềm tin, triết lý",
       story: [
         "Kinh tang lễ của người Chăm Ahiér nói đến ba cõi: dương, âm, thiên đường. Đời người là nao ikak, một “chuyến đi buôn”, một cõi tạm.",
-        "Người chết được hỏa táng; chín mảnh xương trán được giữ lại để nhập Kut, về với tổ tiên. Nghe qua thì rất Ấn Độ: hỏa táng, luân hồi, kiêng bò. Nhưng người Ấn rải tro xuống sông Hằng, không ai giữ xương trán. Người Chăm Ahiér cũng không có kinh Vệ-đà mà tin triết lý Po Kuk, và thờ cả Allah.",
+        "Người chết được hỏa táng; chín mảnh xương trán được giữ lại để nhập Kut, về với tổ tiên. Nghe qua thì rất Ấn Độ: hỏa táng, luân hồi, kiêng bò. Nhưng tục Kut không có ở Ấn Độ: người Ấn rải tro xuống sông Hằng. Người Chăm Ahiér cũng không có kinh Vệ-đà mà tin triết lý Po Kuk, và thờ cả Allah.",
       ],
       hook: "Đạo Ahiér giống Ấn giáo ở đâu, khác ở đâu, và vì sao gọi đây là một tôn giáo đã bản địa hóa?",
       fig: {
@@ -118,7 +118,7 @@ window.STORIES = {
       short: "Tu sĩ Po Adhia, Basaih",
       story: [
         "Lễ Katê ở đền tháp. Trước khi các vị thần xứ sở được ca ngợi, phải có người mở màn. Po Adhia, Cả sư, chủ trì; các Basaih đọc kinh cúng thần lửa, tẩy uế đền tháp, xin phép Po Ginuer Mantri, thần giữ cửa tháp, cho mở cửa.",
-        "Chỉ sau đó thầy Kadhar mới kéo đàn kanhi hát ca ngợi Po Ina Nagar, Po Klaong Garai, Po Romé, và Muk Pajau múa. Người mở màn mặc áo dài trắng, quấn khăn trắng có tua đỏ; chiếc giỏ Bangarac không bao giờ rời tay Cả sư.",
+        "Chỉ sau đó thầy Kadhar mới kéo đàn kanhi hát ca ngợi Po Ina Nagar, Po Klaong Garai, Po Romé, và Muk Pajau múa. Người mở màn mặc áo dài trắng, quấn khăn trắng có tua đỏ; giỏ Bangarac là vật bất ly thân của Cả sư.",
       ],
       hook: "Basaih là ai, lên chức bằng cách nào, và trong nghi lễ đền tháp, trong tang lễ, họ đảm nhận phần nào?",
       fig: {
@@ -128,7 +128,7 @@ window.STORIES = {
         steps: [
           { k: "Nhập môn", name: "Ndung Akaok", text: "Lễ nhập môn, bước đầu vào hàng Paseh (Basaih)." },
           { k: "Bậc 2", name: "Liah", text: "Cấp tiếp theo trong hàng Paseh." },
-          { k: "Bậc 3", name: "Puah", text: "Cấp cao nhất trong hàng Paseh." },
+          { k: "Bậc 3", name: "Puah", text: "Cấp trên Liah, dưới Po Bac." },
           { k: "Phó Cả sư", name: "Po Bac", text: "Còn gọi Ginuer Bac; ở Bình Thuận gọi Po Tapah." },
           { k: "Cả sư", name: "Po Adhia", text: "Đứng đầu một khu đền tháp; giữ bộ kinh Agal Bac; chủ trì lễ nhập Kut." },
         ],
@@ -140,7 +140,7 @@ window.STORIES = {
       short: "Lịch Saka và lịch Chăm",
       story: [
         "Trên tấm bia Đồng Dương có ghi năm 797. Đó không phải năm Dương lịch mà là năm Saka. Cộng 78, ta được 875: năm vua Indravarman II lập Phật viện Đồng Dương.",
-        "Kỷ nguyên Saka của Ấn Độ đã theo các tấm bia vào Champa, và đến nay vẫn còn trong tên lịch của người Chăm: Sakawi, tức Saka cộng Jawi. Thứ Hai của người Chăm gọi là Thom, từ chữ Phạn Soma. Còn trong 12 con giáp, con rùa đứng vào chỗ con khỉ.",
+        "Bia ký Champa ghi năm theo kỷ nguyên Saka của Ấn Độ. Đến nay chữ Saka vẫn còn trong tên lịch của người Chăm: Sakawi, tức Saka cộng Jawi. Thứ Hai của người Chăm gọi là Thom, từ chữ Phạn Soma. Còn trong 12 con giáp, con rùa đứng vào chỗ con khỉ.",
       ],
       hook: "Lịch Chăm hôm nay giữ lại gì của lịch Saka, và đã bản địa hóa, Islam hóa những gì?",
       fig: { type: "calc", title: "Mẹo “+78” và “1 - 4 - 7 - 9 - 11”" },
@@ -150,7 +150,7 @@ window.STORIES = {
       short: "Văn hóa vật thể",
       story: [
         "Ở làng Bàu Trúc, người làm gốm là phụ nữ; mẹ truyền cho con gái. Họ không dùng bàn xoay: người thợ đi vòng quanh khối đất để tạo hình. Gốm không tráng men, nung lộ thiên bằng củi và rơm, ra màu hồng, đỏ tự nhiên.",
-        "Ngày 29/11/2022, UNESCO ghi danh nghệ thuật làm gốm của người Chăm vào Danh sách di sản văn hóa phi vật thể cần bảo vệ khẩn cấp. Cũng như ngôi nhà mà con gái út thừa kế, chiếc nồi gốm ấy là văn hóa vật thể của một xã hội mẫu hệ.",
+        "Ngày 29/11/2022, UNESCO ghi danh nghệ thuật làm gốm của người Chăm vào Danh sách di sản văn hóa phi vật thể cần bảo vệ khẩn cấp.",
       ],
       hook: "Nhà ở, trang phục, ẩm thực, nghề thủ công của người Chăm Ahiér mang dấu ấn tôn giáo và mẫu hệ ra sao?",
       fig: {
@@ -161,7 +161,7 @@ window.STORIES = {
           { big: "Không", label: "men", detail: "không tráng men; màu hồng, đỏ tự nhiên" },
           { big: "Không", label: "lò", detail: "nung lộ thiên bằng củi, rơm" },
         ],
-        note: "Ba chữ “không” ấy là lý do UNESCO coi đây là nghề cổ cần bảo vệ khẩn cấp.",
+        note: "Ba chữ “không” là nét cổ của nghề. Lý do “khẩn cấp” mà bài ôn nêu: đô thị hóa làm khó tìm nguyên liệu, khó thích ứng thị trường, người trẻ ít theo nghề.",
       },
       docThem: "Bá Văn Quyến (2013); Bá Minh Truyền (2022); Trần Thị Thái (2023); Huỳnh Diệp Trâm Anh &amp; Phạm Xuân Hậu (2018).",
     },
@@ -169,7 +169,7 @@ window.STORIES = {
       short: "Văn hóa phi vật thể",
       story: [
         "Trên lá buông, người xưa khắc chữ bằng bút thép hơ nóng rồi bôi mực than. Nay việc chép đã thất truyền: tu sĩ chỉ dùng bản ông cha để lại. Trong cộng đồng còn trên dưới 50 văn bản, khoảng 4.000 trang, do Cả sư các đền tháp ở Ninh Thuận, Bình Thuận giữ.",
-        "Đứng đầu các bản kinh, bùa chú là Homkar, gốc từ âm Om. Những động tác người ngoài tưởng là “ma thuật” khi Cả sư hành lễ thực ra được ghi rõ trong kinh.",
+        "Đứng đầu các bản kinh, bùa chú là Homkar, gốc từ âm Om. Thầy Món nhấn mạnh: những động tác người ngoài tưởng là “ma thuật” khi Cả sư hành lễ thực ra được ghi rõ trong kinh, đó là biểu tượng của thần Shiva.",
       ],
       hook: "Người Chăm viết bằng những loại chữ nào, văn chương có những thể loại gì, và bùa chú nằm ở đâu trong kho văn bản ấy?",
       fig: {
@@ -187,7 +187,7 @@ window.STORIES = {
       short: "Nghi lễ vòng đời",
       story: [
         "Bốn ngày tang lễ của người Chăm Ahiér được dựng như một lần thai nghén. Rạp tang có hình người phụ nữ mang thai nằm ngửa; thi hài trong rạp là thai nhi. Ba bộ ông táo là chín hòn đá, chín tháng.",
-        "Sáng ngày thứ tư, người ta đập vỡ một ông táo cho thêm “10 ngày”. Giữa đường, giàn khiêng xoay đầu: thai nhi trở dạ. Lửa bén giàn thiêu là lúc lọt lòng. Người Chăm tiễn người chết bằng cách cho họ được sinh ra một lần nữa.",
+        "Sáng thứ tư, người ta đập vỡ một ông táo cho thêm “10 ngày”. Giữa đường, giàn khiêng xoay đầu: thai nhi trở dạ. Lửa bén giàn thiêu là lúc lọt lòng. Người Chăm tiễn người chết bằng cách cho họ được sinh ra một lần nữa.",
       ],
       hook: "Trong cả vòng đời người Chăm Ahiér, vì sao tang lễ là nghi lễ giữ nhiều yếu tố Bàlamôn nhất?",
       fig: { type: "rebirth", title: "Tang lễ là một lần sinh lại" },
