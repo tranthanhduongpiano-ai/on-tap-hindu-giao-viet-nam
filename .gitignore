@@ -1,0 +1,7 @@
+.impeccable/
+PRODUCT.md
+DESIGN.md
+*.docx
+*.pdf
+.claude/
+node_modules/
