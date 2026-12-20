@@ -1,21 +1,21 @@
-// Tình huống minh họa (phần Chuyện) và hình tương tác cho từng chủ đề.
+// Đoạn vào đề và hình tương tác cho từng chủ đề.
 // Chỉ dùng dữ kiện có trong bài ôn tập hoàn chỉnh (cập nhật 27/10/2026).
 window.STORIES = {
   a: {
     short: "Khung xương của môn học",
     story: [
-      "Ở Việt Nam, bốn nhóm người cùng gọi mình là Chăm. Nhóm Jat chỉ theo tín ngưỡng bản địa, thờ tổ tiên và đa thần. Nhóm Ahiér hỏa táng người chết, kiêng thịt bò và thịt heo, thờ cả Shiva lẫn Allah. Nhóm Bani/Awal chôn cất, kiêng thịt heo, mộ quay về hướng Tây. Nhóm Chăm Islam cầu nguyện năm lần mỗi ngày theo Islam Sunni chính thống.",
-      "Cùng một dân tộc mà bốn cách sống đạo. Muốn hiểu vì sao, phải nhìn tôn giáo Chăm như một ngôi tháp được xây qua nhiều đời: mỗi đời trát thêm một lớp, không ai đập lớp cũ.",
+      "Sách báo thường gọi tôn giáo của người Chăm bằng hai tên: “Chăm Bàlamôn” và “Chăm Hồi giáo”. Người Chăm thì tự gọi mình theo tôn giáo, bằng bốn tên: Chăm Jat, Chăm Ahiér, Chăm Bani/Awal và Chăm Islam. Theo đó, Chăm Jat là nhóm chỉ theo tín ngưỡng bản địa, thờ tổ tiên và đa thần; Chăm Ahiér là nhóm theo đạo gốc Bàlamôn, hỏa táng người chết, kiêng thịt bò; Chăm Bani/Awal là nhóm chịu ảnh hưởng Islam, chôn người chết, kiêng thịt heo; Chăm Islam là nhóm theo Islam Sunni chính thống (Trương Văn Món, 2023a, tr. 27-32). Thầy Món đề nghị dùng bốn tên tự gọi này; “Chăm Bàlamôn” hay “Chăm Hồi giáo Bani” chỉ là thuật ngữ tạm hiểu (Trương Văn Món, 2023a, tr. 40-42). Web này dùng tên gọi theo cách người Chăm tự gọi mình.",
+      "Vì sao cùng một dân tộc lại có bốn cách sống đạo? Vì tôn giáo người Chăm hình thành qua ba lớp. Lớp gốc là tín ngưỡng bản địa Nam Đảo: thần đất, thần lúa, tổ tiên, mẫu hệ. Lớp thứ hai là Hindu giáo đến từ Ấn Độ thời Champa: Shiva, linga, hỏa táng, kiêng bò. Lớp thứ ba là Islam, đến sau thế kỷ XV: Po Awluah, Ramawan, kiêng heo. Lớp sau không xóa lớp trước; mỗi nhóm Chăm giữ các lớp ấy đậm nhạt khác nhau.",
     ],
     hook: "Đạo Ahiér, đạo Bani là tín ngưỡng dân gian hay tôn giáo, và năm ý nào xuyên suốt mọi câu hỏi của môn?",
     fig: {
       type: "layers",
-      title: "Ngôi tháp ba lớp",
-      note: "Người thợ Chăm không đập lớp cũ mà trát các lớp dính vào nhau.",
+      title: "Ba lớp trong tôn giáo người Chăm",
+      note: "Lớp sau không xóa lớp trước: cả ba lớp cùng có mặt trong đạo Ahiér hôm nay.",
       layers: [
-        { k: "Chóp", name: "Lớp Islam", when: "xây thêm sau thế kỷ XV", items: ["Po Awluah", "Ramawan", "kiêng heo"] },
-        { k: "Thân", name: "Lớp Ấn Độ", when: "thời Champa, tầng cung đình", items: ["Shiva", "linga", "hỏa táng", "kiêng bò"] },
-        { k: "Móng", name: "Tín ngưỡng bản địa Nam Đảo", when: "tầng dân thường", items: ["thần đất", "thần lúa", "tổ tiên", "mẫu hệ"] },
+        { k: "Lớp 3", name: "Lớp Islam", when: "xây thêm sau thế kỷ XV", items: ["Po Awluah", "Ramawan", "kiêng heo"] },
+        { k: "Lớp 2", name: "Lớp Ấn Độ", when: "thời Champa, tầng cung đình", items: ["Shiva", "linga", "hỏa táng", "kiêng bò"] },
+        { k: "Lớp 1", name: "Tín ngưỡng bản địa Nam Đảo", when: "tầng dân thường", items: ["thần đất", "thần lúa", "tổ tiên", "mẫu hệ"] },
       ],
     },
   },
@@ -23,10 +23,10 @@ window.STORIES = {
     1: {
       short: "Tổng quan về Ấn Độ",
       story: [
-        "Hãy hình dung tuyến thương mại biển qua vịnh Bengal, nối Ấn Độ với Đông Nam Á. Bài ôn ghi: thương nhân đi cùng tu sĩ; trên thuyền buôn có tu sĩ Bà-la-môn và tăng sĩ Phật giáo lo cúng tế cầu an, và họ truyền đạo ở những nơi thuyền đợi gió mùa.",
-        "Theo đường ấy, Ấn Độ gửi sang một “gói văn hóa”: chữ Phạn, sử thi, tôn giáo, mô hình vương quyền. Theo Le Thi Hang Nga (2020), Hindu giáo đến vùng đất Việt Nam ngày nay khoảng thế kỷ I SCN, và dấu ấn của nó còn thấy trong các nền văn hóa Phù Nam, Óc Eo, Champa.",
+        "Hindu giáo ở Việt Nam có gốc từ Ấn Độ. Theo Le Thi Hang Nga (2020), Hindu giáo đến vùng đất Việt Nam ngày nay khoảng thế kỷ I SCN; dấu ấn của nó còn trong các nền văn hóa Phù Nam, Óc Eo, Champa.",
+        "Con đường đến là đường biển nối Ấn Độ với Đông Nam Á. Trên thuyền buôn có tu sĩ Bà-la-môn và tăng sĩ Phật giáo lo cúng tế cầu an; họ truyền đạo ở những nơi thuyền đợi gió mùa. Cùng với tôn giáo, Ấn Độ đưa sang chữ Phạn, sử thi và mô hình vương quyền. Vì vậy, muốn hiểu Hindu giáo ở Việt Nam, trước hết cần biết Ấn Độ: địa lý, lịch sử, tộc người, văn hóa - tôn giáo, kinh tế - chính trị.",
       ],
-      hook: "Đất nước bên kia vịnh Bengal có gì về địa lý, lịch sử, tôn giáo, để đủ sức gửi sang Champa cả tôn giáo, chữ viết lẫn sử thi?",
+      hook: "Ấn Độ là đất nước thế nào, và vì sao văn hóa Ấn Độ đến được Champa?",
       fig: {
         type: "trio",
         title: "Mẹo “4 - 4 - 2”",
@@ -41,11 +41,10 @@ window.STORIES = {
     2: {
       short: "Veda, Bàlamôn, Hindu và Phật giáo",
       story: [
-        "Kinh Veda được coi là Śruti, “điều được nghe”, thiên khải, không do người viết ra. Trung tâm của Veda giáo là tế lửa, và thần lửa là Agni.",
-        "Đức Phật Gautama (thế kỷ V TCN), xuất thân đẳng cấp Kshatriya, lập ra một con đường khác: Phật giáo bác thẩm quyền Veda, phê phán tế lễ giết vật và đẳng cấp do sinh ra. Về sau, Hindu giáo lại “thu nạp” bằng cách coi Đức Phật là một hóa thân của Vishnu.",
-        "Còn ở người Chăm hôm nay, thần lửa Agni thành Yang Apui, và lớp Veda vẫn còn sống trong kinh của thầy Basaih.",
+        "Bốn tên gọi Veda giáo, Bàlamôn giáo, Hindu giáo và Phật giáo rất dễ lẫn. Ba tên đầu là ba giai đoạn nối nhau của cùng một truyền thống: Vệ-đà → Bàlamôn → Ấn giáo chính thống (Trương Văn Món, 2023a, tr. 33). Theo đó, Veda giáo là đạo của kinh Veda, được coi là Śruti, “điều được nghe”, thiên khải; trung tâm là tế lửa, thần lửa là Agni. Bàlamôn giáo là giai đoạn tầng lớp tăng lữ Bà-la-môn nắm đạo: tế lễ vạn năng, Bà-la-môn tối thượng. Hindu giáo là giai đoạn đạo lan rộng ra dân gian.",
+        "Phật giáo thì ra đời bên ngoài dòng ấy. Đức Phật Gautama (thế kỷ V TCN) bác thẩm quyền Veda, phê phán tế lễ giết vật và đẳng cấp do sinh ra. Về sau, Hindu giáo lại coi Đức Phật là một hóa thân của Vishnu. Ở người Chăm hôm nay, thần lửa Agni thành Yang Apui, và lớp Veda vẫn còn trong kinh của thầy Basaih.",
       ],
-      hook: "Bốn truyền thống này nối nhau thế nào: ai kế thừa ai, ai phản biện ai, ai thu nạp lại ai?",
+      hook: "Veda, Bàlamôn, Hindu và Phật giáo khác nhau ra sao, và nối với nhau thế nào?",
       fig: {
         type: "steps",
         title: "Mẹo “cây và cành”",
@@ -61,20 +60,20 @@ window.STORIES = {
     3: {
       short: "Champa và sự du nhập Hindu giáo",
       story: [
-        "Năm 658, tên “Nagara Campa” lần đầu xuất hiện trên bia Mỹ Sơn và Đồng Dương. Sử Trung Hoa gọi vùng đất này là Lâm Ấp (thế kỷ II-VIII), Hoàn Vương (thế kỷ VIII-IX), từ thế kỷ IX gọi là Chiêm Thành.",
-        "Trong đền ở Mỹ Sơn, linga mang tên vua ghép với tên thần: Bhadreśvara là Bhadravarman cộng Īśvara. Bài ôn ví Hindu giáo đến Champa như một “bộ triều phục” may theo khuôn Ấn Độ: vua mặc khi lên ngôi, khi dựng tháp, khi khắc bia; dân làng vẫn mặc áo vải thường.",
+        "Champa là vương quốc cổ ở miền Trung Việt Nam, gồm năm tiểu quốc trải từ Quảng Bình đến Bình Thuận ngày nay (Nguyễn Văn Quý, 2024). Tên tự gọi “Nagara Campa” xuất hiện lần đầu trên bia Mỹ Sơn và Đồng Dương năm 658. Sử Trung Hoa gọi vùng đất này theo từng thời: Lâm Ấp (thế kỷ II-VIII), Hoàn Vương (thế kỷ VIII-IX), từ thế kỷ IX là Chiêm Thành.",
+        "Hindu giáo đến Champa theo đường thương mại biển, khoảng thế kỷ I-II SCN, và chủ yếu ở tầng trên: vua, quý tộc, tăng lữ. Chẳng hạn, linga ở đền mang tên vua ghép với tên thần: Bhadreśvara là Bhadravarman cộng Īśvara. Tầng dưới vẫn giữ tín ngưỡng bản địa; Phan Quốc Anh nói Bàlamôn giáo “chỉ đến được với tầng lớp trên”.",
       ],
-      hook: "Hindu giáo vào Champa bằng con đường nào, khi nào, và vì sao chỉ phủ lên tầng trên của xã hội?",
+      hook: "Hindu giáo vào Champa bằng đường nào, khi nào, và vì sao chủ yếu ở tầng vua chúa, quý tộc?",
       fig: { type: "timeline-lead", title: "Các mốc lịch sử Champa" },
       docThem: "Maspero (1928); Nguyễn Văn Quý (2024); Trương Văn Món (2023b), tham luận, mục 3.2.3; Trần Kỳ Phương &amp; Nakamura (2008).",
     },
     4: {
       short: "Đền tháp và hệ thống thần linh",
       story: [
-        "Bước qua gopura, tháp cổng. Đi tiếp qua mandapa, tiền sảnh. Trước mặt là kalan, tháp chính, cửa nhìn về phía mặt trời mọc. Ngôi tháp vuông nhiều tầng thu nhỏ dần lên cao: đó là núi Meru, nơi thần ngự.",
-        "Lòng tháp tối. Ở giữa là bệ yoni - linga có rãnh thoát nước thiêng. Ở Po Klaong Garai, linga khắc mặt vua. Ở Po Romé, tượng vua nhiều tay trên yoni lại đội mũ ống kiểu mũ Fez của Islam. Tháp chỉ mở cửa trong vài lễ lớn mỗi năm.",
+        "Đền tháp Chăm được xây theo ý niệm núi Meru, nơi thần ngự. Vì vậy tháp chính (kalan) có thân vuông, nhiều tầng thu nhỏ dần lên cao, cửa chính thường quay về hướng Đông. Một quần thể tháp thường có tháp cổng (gopura), tiền sảnh (mandapa) và tháp chính; giữa lòng tháp chính là bệ yoni - linga.",
+        "Thần trong tháp có gốc Ấn Độ, nhưng khi về với người Chăm thì đổi tên, đổi vai. Chẳng hạn, ở tháp Po Klaong Garai, linga khắc mặt vua; ở tháp Po Romé, tượng vua nhiều tay trên yoni lại đội mũ Fez của Islam. Thần gốc Ấn được thờ chung với thần bản địa và thần gốc Islam.",
       ],
-      hook: "Một ngôi tháp gạch được dựng theo ý niệm gì, và các vị thần Ấn Độ đã đổi tên, đổi vai ra sao khi về với người Chăm?",
+      hook: "Đền tháp Chăm được xây thế nào, thờ ai, và các vị thần Ấn Độ đã đổi thành thần Chăm ra sao?",
       fig: {
         type: "steps",
         title: "Đi vào quần thể tháp",
@@ -90,10 +89,10 @@ window.STORIES = {
     5: {
       short: "Giáo lý, niềm tin, triết lý",
       story: [
-        "Kinh tang lễ của người Chăm Ahiér nói đến ba cõi: dương, âm, thiên đường. Đời người là nao ikak, một “chuyến đi buôn”, một cõi tạm.",
-        "Người chết được hỏa táng; chín mảnh xương trán được giữ lại để nhập Kut, về với tổ tiên. Nghe qua thì rất Ấn Độ: hỏa táng, luân hồi, kiêng bò. Nhưng tục Kut không có ở Ấn Độ: người Ấn rải tro xuống sông Hằng. Người Chăm Ahiér cũng không có kinh Vệ-đà mà tin triết lý Po Kuk, và thờ cả Allah.",
+        "Người Chăm Ahiér hay bị gọi là “Chăm Bàlamôn”, như thể họ theo đúng Bàlamôn giáo Ấn Độ. Thực ra đạo Ahiér chỉ giống Ấn giáo một phần. Giống ở chỗ tin nghiệp, luân hồi, hỏa táng người chết và kiêng bò. Khác ở chỗ không có kinh Vệ-đà mà tin triết lý Po Kuk, thờ cả Allah, và giữ chín mảnh xương trán của người chết để nhập Kut dòng mẹ; tục Kut không có ở Ấn Độ.",
+        "Đạo Ahiér có đủ các yếu tố của một tôn giáo: giáo lý (Sakkarai Po Kuk), giáo luật (adat cam), giáo lịch (Sakawi Ahiér), tu sĩ và kinh (Agal Bac). Vì vậy thầy Món gọi đây là một tôn giáo dân tộc đã bản địa hóa.",
       ],
-      hook: "Đạo Ahiér giống Ấn giáo ở đâu, khác ở đâu, và vì sao gọi đây là một tôn giáo đã bản địa hóa?",
+      hook: "Đạo Hindu của người Chăm còn giống Ấn giáo ở đâu, và đã thành đạo riêng của người Chăm ở đâu?",
       fig: {
         type: "sort",
         title: "Mẹo “5 giống - 5 khác”",
@@ -117,10 +116,10 @@ window.STORIES = {
     6: {
       short: "Tu sĩ Po Adhia, Basaih",
       story: [
-        "Lễ Katê ở đền tháp. Trước khi các vị thần xứ sở được ca ngợi, phải có người mở màn. Po Adhia, Cả sư, chủ trì; các Basaih đọc kinh cúng thần lửa, tẩy uế đền tháp, xin phép Po Ginuer Mantri, thần giữ cửa tháp, cho mở cửa.",
-        "Chỉ sau đó thầy Kadhar mới kéo đàn kanhi hát ca ngợi Po Ina Nagar, Po Klaong Garai, Po Romé, và Muk Pajau múa. Người mở màn mặc áo dài trắng, quấn khăn trắng có tua đỏ; giỏ Bangarac là vật bất ly thân của Cả sư.",
+        "Basaih là tầng lớp tu sĩ chuyên nghiệp của người Chăm Ahiér. Người đứng đầu mỗi khu đền tháp là Po Adhia, còn gọi là Cả sư. Họ không làm mọi việc một mình: một lễ ở tháp cần nhiều nhóm chủ lễ, mỗi nhóm một phần việc (Đổng Thành Danh, 2017a).",
+        "Chẳng hạn, trong lễ Katê, Po Adhia chủ trì; các Basaih đọc kinh khai lễ: cúng thần lửa, tẩy uế đền tháp, xin phép Po Ginuer Mantri, thần giữ cửa tháp, cho mở cửa. Sau đó thầy Kadhar mới kéo đàn kanhi hát ca ngợi Po Ina Nagar, Po Klaong Garai, Po Romé, và Muk Pajau múa.",
       ],
-      hook: "Basaih là ai, lên chức bằng cách nào, và trong nghi lễ đền tháp, trong tang lễ, họ đảm nhận phần nào?",
+      hook: "Po Adhia và Basaih là ai, lên chức bằng cách nào, và họ làm gì trong lễ ở đền tháp, trong tang lễ?",
       fig: {
         type: "steps",
         title: "Chuỗi cấp bậc Basaih",
@@ -139,20 +138,20 @@ window.STORIES = {
     7: {
       short: "Lịch Saka và lịch Chăm",
       story: [
-        "Trên tấm bia Đồng Dương có ghi năm 797. Đó không phải năm Dương lịch mà là năm Saka. Cộng 78, ta được 875: năm vua Indravarman II lập Phật viện Đồng Dương.",
-        "Bia ký Champa ghi năm theo kỷ nguyên Saka của Ấn Độ. Đến nay chữ Saka vẫn còn trong tên lịch của người Chăm: Sakawi, tức Saka cộng Jawi. Thứ Hai của người Chăm gọi là Thom, từ chữ Phạn Soma. Còn trong 12 con giáp, con rùa đứng vào chỗ con khỉ.",
+        "Lịch Saka là lịch của Ấn Độ: năm 1 Saka bằng năm 78 SCN. Bia ký Champa ghi năm theo lịch này. Chẳng hạn, bia Đồng Dương ghi năm 797 Saka; cộng 78, ta được năm 875, năm vua Indravarman II lập Phật viện Đồng Dương.",
+        "Lịch người Chăm dùng hôm nay gọi là Sakawi, tức Saka cộng Jawi: lịch gốc Ấn ghép thêm lịch của Islam, dùng chung cho cả Chăm Ahiér và Chăm Awal. Tên ngày vẫn còn dấu Ấn Độ: thứ Hai gọi là Thom, từ chữ Phạn Soma. Còn trong 12 con giáp, con rùa đứng vào chỗ con khỉ.",
       ],
-      hook: "Lịch Chăm hôm nay giữ lại gì của lịch Saka, và đã bản địa hóa, Islam hóa những gì?",
+      hook: "Lịch Chăm hôm nay nhận gì từ lịch Saka của Ấn Độ, và thêm gì của riêng mình?",
       fig: { type: "calc", title: "Mẹo “+78” và “1 - 4 - 7 - 9 - 11”" },
       docThem: "“Tìm hiểu về lịch Chăm” (theo tư liệu Thiên Sanh Cảnh); “Cham calendar” (Wikipedia); Bá Văn Quyến (2013). Sách chính của thầy là Sakaya (2016) <em>Lịch pháp của người Chăm</em>, chưa có bản điện tử.",
     },
     8: {
       short: "Văn hóa vật thể",
       story: [
-        "Ở làng Bàu Trúc, người làm gốm là phụ nữ; mẹ truyền cho con gái. Họ không dùng bàn xoay: người thợ đi vòng quanh khối đất để tạo hình. Gốm không tráng men, nung lộ thiên bằng củi và rơm, ra màu hồng, đỏ tự nhiên.",
-        "Ngày 29/11/2022, UNESCO ghi danh nghệ thuật làm gốm của người Chăm vào Danh sách di sản văn hóa phi vật thể cần bảo vệ khẩn cấp.",
+        "Văn hóa vật thể là những gì cầm, nhìn, ở được: ngôi nhà, bộ áo, mâm cơm, cái nồi gốm. Ở người Chăm Ahiér, mỗi thứ ấy đều mang dấu tôn giáo hoặc dấu mẫu hệ.",
+        "Chẳng hạn, ở làng Bàu Trúc, người làm gốm là phụ nữ; mẹ truyền cho con gái. Họ không dùng bàn xoay mà đi vòng quanh khối đất để tạo hình. Gốm không tráng men, nung lộ thiên bằng củi và rơm. Ngày 29/11/2022, UNESCO ghi danh nghệ thuật làm gốm của người Chăm vào Danh sách di sản văn hóa phi vật thể cần bảo vệ khẩn cấp.",
       ],
-      hook: "Nhà ở, trang phục, ẩm thực, nghề thủ công của người Chăm Ahiér mang dấu ấn tôn giáo và mẫu hệ ra sao?",
+      hook: "Tôn giáo và mẫu hệ hiện ra thế nào trong nhà ở, trang phục, món ăn và nghề thủ công của người Chăm?",
       fig: {
         type: "trio",
         title: "Mẹo “Gốm không xoay, lửa không lò”",
@@ -168,10 +167,10 @@ window.STORIES = {
     9: {
       short: "Văn hóa phi vật thể",
       story: [
-        "Trên lá buông, người xưa khắc chữ bằng bút thép hơ nóng rồi bôi mực than. Nay việc chép đã thất truyền: tu sĩ chỉ dùng bản ông cha để lại. Trong cộng đồng còn trên dưới 50 văn bản, khoảng 4.000 trang, do Cả sư các đền tháp ở Ninh Thuận, Bình Thuận giữ.",
-        "Đứng đầu các bản kinh, bùa chú là Homkar, gốc từ âm Om. Thầy Món nhấn mạnh: những động tác người ngoài tưởng là “ma thuật” khi Cả sư hành lễ thực ra được ghi rõ trong kinh, đó là biểu tượng của thần Shiva.",
+        "Văn hóa phi vật thể là phần không cầm nắm được: tiếng nói, chữ viết, văn chương, lời kinh. Tiếng Chăm thuộc ngữ hệ Nam Đảo. Chữ Chăm có hai nguồn: chữ gốc Phạn và chữ gốc Ả Rập.",
+        "Kinh sách xưa được khắc trên lá buông bằng bút thép hơ nóng, rồi bôi mực than. Nay việc chép đã thất truyền. Trong cộng đồng còn trên dưới 50 văn bản, khoảng 4.000 trang, do Cả sư các đền tháp ở Ninh Thuận, Bình Thuận giữ. Đứng đầu các bản kinh, bùa chú là Homkar, gốc từ âm Om (Trương Văn Món, 2015).",
       ],
-      hook: "Người Chăm viết bằng những loại chữ nào, văn chương có những thể loại gì, và bùa chú nằm ở đâu trong kho văn bản ấy?",
+      hook: "Người Chăm viết bằng những loại chữ nào, có những tác phẩm nào, và bùa chú, kinh cúng được giữ ở đâu?",
       fig: {
         type: "steps",
         title: "Ba thời kỳ chữ viết gốc Phạn",
@@ -186,18 +185,18 @@ window.STORIES = {
     10: {
       short: "Nghi lễ vòng đời",
       story: [
-        "Bốn ngày tang lễ của người Chăm Ahiér được dựng như một lần thai nghén. Rạp tang có hình người phụ nữ mang thai nằm ngửa; thi hài trong rạp là thai nhi. Ba bộ ông táo là chín hòn đá, chín tháng.",
-        "Sáng ngày thứ tư của tang lễ, người ta đập vỡ một ông táo cho thêm “10 ngày”. Giữa đường, giàn khiêng xoay đầu: thai nhi trở dạ. Lửa bén giàn thiêu là lúc lọt lòng. Người Chăm tiễn người chết bằng cách cho họ được sinh ra một lần nữa.",
+        "Nghi lễ vòng đời là các lễ đánh dấu từng chặng của đời người: sinh, trưởng thành, cưới, chết. Ở người Chăm Ahiér, lễ sinh, lễ trưởng thành, lễ cưới chủ yếu mang tính bản địa; các lễ vòng đời Bàlamôn đã mất. Riêng tang lễ do tăng lữ Basaih lo, nên còn giữ hỏa táng và nhiều biểu tượng gốc Ấn. Mọi lễ vòng đời đều đặt trong bối cảnh mẫu hệ.",
+        "Thầy Món đọc tang lễ như một lần sinh lại (Trương Văn Món, 2021). Rạp tang có hình người phụ nữ mang thai nằm ngửa; thi hài trong rạp là thai nhi; ba bộ ông táo là chín hòn đá, ứng với chín tháng. Lửa bén giàn thiêu là lúc lọt lòng: người chết được sinh ra một lần nữa.",
       ],
-      hook: "Trong cả vòng đời người Chăm Ahiér, vì sao tang lễ là nghi lễ giữ nhiều yếu tố Bàlamôn nhất?",
+      hook: "Người Chăm Ahiér làm những lễ gì từ lúc sinh đến lúc chết, và vì sao tang lễ giữ nhiều dấu Bàlamôn nhất?",
       fig: { type: "rebirth", title: "Tang lễ là một lần sinh lại" },
       docThem: "Phan Quốc Anh (2005); Trương Văn Món (2021); Trần Thị Thái (2022); Đổng Thành Danh (2017b).",
     },
     11: {
       short: "Âm nhạc và thánh ca",
       story: [
-        "Trước khi thiêu, ông Daoh hát ru hồn người chết: đời là cõi tạm, như một cuộc đi buôn dài. Trong đám thiêu “bốn thầy”, bốn cây đàn kanhi khấn suốt bốn ngày đêm.",
-        "Đàn kanhi có bầu bằng mai rùa núi, cần tre, cung kéo bằng lông đuôi ngựa, và không bao giờ tấu chung nhạc cụ khác. Ở lễ Rija, thầy Maduen đặt trống paranưng trước ngực, vỗ bằng ngón tay: tiếng nhỏ, trầm, nhưng giữ vai chỉ huy.",
+        "Với người Chăm, âm nhạc là ngôn ngữ để nói chuyện với thần linh. Vì vậy mỗi nhánh chức sắc có nhạc cụ và lối hát riêng. Theo đó, Basaih dùng nhạc cụ làm tín hiệu thiêng; thầy Kadhar hát thánh ca với đàn kanhi, đàn không bao giờ hòa tấu với nhạc cụ khác; thầy Maduen vỗ trống paranưng hát thánh ca trong lễ Rija (Đổng Thành Danh &amp; Hoàng Văn Chung, 2022).",
+        "Âm nhạc có mặt cả trong tang lễ. Trước khi thiêu, ông Daoh hát ru hồn người chết, với lời “đời là cõi tạm, như một cuộc đi buôn dài”.",
       ],
       hook: "Ba nhánh chức sắc dùng ba kiểu âm nhạc nào, và một bài thánh ca ở đền tháp được dựng ra sao?",
       fig: { type: "body", title: "Mẹo “Đầu - Thân - Chân”" },
@@ -206,10 +205,10 @@ window.STORIES = {
     12: {
       short: "Ahiér, Awal và các dân tộc",
       story: [
-        "Truyện dân gian kể: có một người chết nằm bên đường. Người Awal tốt bụng chôn cất; heo đào hố, dông mang nước rửa xác. Vì thế người Awal chôn người chết và kiêng heo, kiêng dông.",
-        "Người Ahiér chê xác hôi, nên phải làm lễ bên thi hài, hỏa táng, và phải nhờ bò Kapil chở về với tổ tiên; vì thế kiêng bò. Người chết bên đường ấy là thần giả dạng.",
+        "Người Chăm không theo cùng một đạo. Chăm Ahiér theo đạo gốc Bàlamôn; Chăm Awal, còn gọi là Bani, chịu ảnh hưởng Islam; Chăm Islam theo Islam chính thống. Hai tên Ahiér và Awal có nghĩa “sau” và “trước”: Awal là những người theo Po Awluah trước thời vua Po Romé, Ahiér là những người theo sau (Đổng Thành Danh, 2020; Trương Văn Món, 2023).",
+        "Lúc đầu, Ahiér và Awal xung đột. Vua Po Romé (1627-1651) dung hòa hai cộng đồng thành một cặp: Awal là nữ, là vợ; Ahiér là nam, là chồng. Từ đó, gần như mọi thứ trong đời sống tôn giáo Chăm đều có hai nửa: lịch, lễ, tu sĩ, nơi thờ, cả hội đồng tôn giáo.",
       ],
-      hook: "Hai cộng đồng khác đạo nhưng sống chung: họ được ghép thành cặp ra sao, và vì sao ít xung đột?",
+      hook: "Người Chăm Ahiér sống với Chăm Bani, Chăm Islam và các dân tộc khác ra sao, và vì sao khác đạo mà ít xung đột?",
       fig: {
         type: "sort",
         title: "Mẹo “Hai vợ chồng chung một nhà”",
@@ -235,10 +234,10 @@ window.STORIES = {
     13: {
       short: "Po Ina Nagar, tháp Bà Nha Trang",
       story: [
-        "Trên đồi Cù Lao, cửa sông Cái, Nha Trang, tháp chính thờ một nữ thần mười tay ngồi trên bệ yoni. Thân tượng là Bhagavatī, nữ thần diệt quỷ gốc Ấn. Đầu tượng đã được thay, sơn son thếp vàng theo kiểu nữ thần Việt.",
-        "Thầy Món gọi đó là “nửa Chăm nửa Việt, đầu Việt thân Chăm”. Người Chăm gọi bà là Po Ina Nagar, Mẹ xứ sở. Người Việt gọi bà là Thiên Y A Na.",
+        "Po Ina Nagar = Po (vị, ngài) + Ina (mẹ) + Nagar (từ chữ Phạn nagara: xứ sở), nghĩa là Mẹ xứ sở. Gốc của bà là nữ thần Bhagavatī của Hindu giáo. Người Chăm bản địa hóa bà thành Mẹ xứ sở, nữ thần sáng thế; người Việt tiếp nhận và gọi bà là Thiên Y A Na.",
+        "Nơi thờ bà tiêu biểu là tháp Bà trên đồi Cù Lao, cửa sông Cái, Nha Trang. Tượng ở tháp chính có thân là Bhagavatī mười tay ngồi trên bệ yoni, còn đầu đã được thay theo kiểu nữ thần Việt. Thầy Món gọi đó là tượng “nửa Chăm nửa Việt, đầu Việt thân Chăm”.",
       ],
-      hook: "Một nữ thần đã đổi áo mấy lần, và mỗi lần đổi nói gì về cộng đồng đang thờ bà?",
+      hook: "Po Ina Nagar là ai, từ đâu mà có, và vì sao tháp Bà Nha Trang được cả người Chăm lẫn người Việt thờ?",
       fig: {
         type: "steps",
         title: "Mẹo “Ba lần đổi áo”",
@@ -255,10 +254,10 @@ window.STORIES = {
     14: {
       short: "Po Ina Nagar và Mariamman",
       story: [
-        "Số 45 Trương Định, giữa Sài Gòn. Cổng đền ghi “Đền Bà Mariamman”; người Việt quen gọi Chùa Bà Ấn. Người Chettiar gốc Tamil Nadu dựng nơi đây đầu thế kỷ XX, ban đầu chỉ là miếu nhỏ mái tôn; năm 1950-1952 xây lại theo kiến trúc Nam Ấn.",
-        "Sau 1975, có lúc một phần đền thành xưởng nhang. Mở lại năm 1990, từ đó người Việt đến thờ đông hơn người Ấn. Thứ Sáu là ngày của Mẹ Śakti theo Hindu giáo; mồng 1 và 15 âm lịch là ngày của người Việt: hai “thời gian thiêng” trong cùng một ngôi đền.",
+        "Po Ina Nagar và Mariamman đều là nữ thần mẹ gốc Ấn Độ, thuộc truyền thống Devī/Śakti. Po Ina Nagar đến từ thời cổ qua vương quốc Champa và đã biến đổi rất sâu. Mariamman đến muộn, cuối thế kỷ XIX - đầu thế kỷ XX, theo người Chettiar gốc Tamil Nadu, và gần như giữ nguyên diện mạo Nam Ấn.",
+        "Bà được thờ ở đền số 45 Trương Định, TP.HCM, mà người Việt quen gọi là Chùa Bà Ấn. Đền dựng đầu thế kỷ XX, xây lại năm 1950-1952 theo kiến trúc Nam Ấn. Từ khi mở lại năm 1990, người Việt đến thờ đông hơn người Ấn (Le Thi Hang Nga, 2020).",
       ],
-      hook: "Cùng là nữ thần mẹ gốc Ấn, vì sao Po Ina Nagar và Mariamman lại biến đổi theo hai cách khác nhau đến thế?",
+      hook: "Cùng là nữ thần mẹ gốc Ấn, Po Ina Nagar và Mariamman giống và khác nhau ở đâu?",
       fig: { type: "compare", title: "Mẹo “Hạt giống và chậu cây”" },
       docThem: "Le Thi Hang Nga (2020); dùng thêm tài liệu của chủ đề 13.",
     },

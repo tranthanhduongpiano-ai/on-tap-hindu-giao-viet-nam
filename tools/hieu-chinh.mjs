@@ -120,10 +120,10 @@ export const HIEU_CHINH = [
   },
   {
     muc: "Chủ đề 7, bảng lễ: tháng Ramawan",
-    cu: "“người Ahiér không hỏa táng trong tháng này”",
-    moi: "Bỏ vế này; giữ quy định hỏa táng theo nguồn có dẫn",
-    nguon: "Vũ Thị Thu Hà & Đổng Thành Danh (2022) chỉ ghi hỏa táng làm quanh năm trừ tháng 1 và tháng 11 lịch Chăm; không tìm được nguồn nào cho vế về Ramawan.",
-    sua: [["tháng chay của Chăm Awal; người Ahiér không hỏa táng trong tháng này", "tháng chay của Chăm Awal"]],
+    cu: "“người Ahiér không hỏa táng trong tháng này”, không ghi nguồn",
+    moi: "Giữ nguyên ý này, ghi thêm nguồn",
+    nguon: "Đổng Văn Dinh (2021) ghi rõ: trong mùa Ramưwan của người Chăm Bani, người Chăm Bàlamôn không được làm lễ hỏa táng. (Bản web trước đã bỏ vế này vì tưởng không có nguồn; nay khôi phục.)",
+    sua: [["tháng chay của Chăm Awal; người Ahiér không hỏa táng trong tháng này", "tháng chay của Chăm Awal; người Ahiér không hỏa táng trong tháng này (Đổng Văn Dinh, 2021)"]],
   },
   {
     muc: "Chủ đề 10, tang lễ: “sáng thứ tư”",

@@ -180,6 +180,65 @@ data.refs.sort((a, b) => {
 });
 data.hieuChinh = HIEU_CHINH.map(({ muc, cu, moi, nguon }) => ({ muc, cu, moi, nguon }));
 
+// Bản viết lại dễ đọc của từng chủ đề (tools/viet-lai/cdNN.mjs), áp sau các hiệu chỉnh.
+// Dữ kiện phải giữ nguyên: bước dựng liệt kê số, thuật ngữ, tên riêng của bản cũ không còn trong bản mới.
+const { existsSync } = await import("node:fs");
+const { pathToFileURL } = await import("node:url");
+const chuTopic = (t) =>
+  [t.moc, t.chot, ...t.nho, t.meo, t.danY.q, ...t.danY.items, ...t.sections.flatMap((s) => [s.h, ...s.blocks.flatMap((b) => (b.rows ? b.rows.flat() : [b.h]))])]
+    .filter(Boolean)
+    .join(" \n ")
+    .replace(/&amp;/g, "&");
+function dauVet(html) {
+  const s = html.replace(/&amp;/g, "&");
+  const out = new Set();
+  for (const m of s.matchAll(/\d+(?:[.,]\d+)*/g)) out.add(m[0]);
+  for (const m of s.matchAll(/<(em|strong)>([\s\S]*?)<\/\1>|\(([^()]*)\)/g))
+    for (const w of (m[2] || m[3] || "").replace(/<[^>]+>/g, "").match(/[\p{L}][\p{L}'’]*/gu) || []) if (w.length > 2) out.add(w);
+  const tron = s.replace(/<[^>]+>/g, "");
+  for (const m of tron.matchAll(/(?<=[\p{Ll},] )[\p{Lu}][\p{L}'’]+/gu)) out.add(m[0]);
+  return out;
+}
+let canhBao = 0;
+for (const t of data.topics) {
+  const f = new URL("./viet-lai/cd" + String(t.n).padStart(2, "0") + ".mjs", import.meta.url);
+  if (!existsSync(f)) continue;
+  const moi = (await import(f.href)).default;
+  const cu = JSON.parse(JSON.stringify(t));
+  for (const k of ["moc", "chot", "nho", "meo", "danY", "sections", "title"]) if (moi[k] !== undefined) t[k] = moi[k];
+  t.sections = t.sections.map((sec) => ({
+    h: sec.h,
+    blocks: sec.blocks.map((b) => {
+      if (b.t !== "giu") return b;
+      const g = cu.sections[b.i] && cu.sections[b.i].blocks[b.j];
+      if (!g) {
+        console.error("CĐ", t.n, "giu không có khối", b.i, b.j);
+        process.exit(1);
+      }
+      return g;
+    }),
+  }));
+  const moiChu = chuTopic(t).replace(/<[^>]+>/g, "");
+  const moiThuong = moiChu.toLowerCase();
+  const thieu = [...dauVet(chuTopic(cu))].filter((w) => (/^[\p{Lu}\d]/u.test(w) ? !moiChu.includes(w) : !moiThuong.includes(w.toLowerCase())));
+  if (thieu.length) {
+    canhBao++;
+    console.log("CĐ " + t.n + " - bản viết lại thiếu:", thieu.join(" | "));
+  }
+}
+if (canhBao) console.log("(Xem lại các chữ trên: dữ kiện bị rơi thì đưa lại; chỉ là chữ nối thì bỏ qua.)");
+
+// Viết lại dễ đọc các phần ngoài chủ đề (tools/viet-lai/khac.mjs)
+for (const [phan, a, b] of (await import(new URL("./viet-lai/khac.mjs", import.meta.url).href)).default) {
+  const A = JSON.stringify(a).slice(1, -1);
+  const j = JSON.stringify(data[phan]);
+  if (!j.includes(A)) {
+    console.error("khac.mjs: không thấy trong " + phan + ":", a.slice(0, 60));
+    process.exit(1);
+  }
+  data[phan] = JSON.parse(j.split(A).join(JSON.stringify(b).slice(1, -1)));
+}
+
 // Kiểm tra: không còn ngoặc thẳng hay gạch dài trong chữ hiển thị
 const all = JSON.stringify(data).replace(/<[^>]+>/g, "");
 const bad = (all.match(/\\"|'|\u2013|\u2014/g) || []).length;

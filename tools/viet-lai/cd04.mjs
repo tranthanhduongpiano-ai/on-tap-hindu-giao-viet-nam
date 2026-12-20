@@ -1,0 +1,58 @@
+import { p, li, li2, giu } from "./_h.mjs";
+
+export default {
+  moc: "Tháp là núi Meru - thần cũ, thần mới - ba nhóm thần.",
+  sections: [
+    {
+      h: "Đền tháp: kiến trúc",
+      blocks: [
+        li("<strong>Số lượng.</strong> Từ Thừa Thiên Huế đến Bình Thuận còn khoảng 20 cụm, hơn 40 ngôi tháp có niên đại thế kỷ VII-XVII (Nguyễn Thị Thu Thủy, 2017). Thầy Món tính rộng hơn: khoảng 250 đền tháp của Chăm Ahiér, gồm cả đền làng."),
+        li("<strong>Kỹ thuật.</strong> Tháp xây bằng gạch nung xếp khít. Chất kết dính đến nay chưa được giải mã thống nhất. Người thợ xây xong rồi mới chạm khắc thẳng lên gạch. Trụ cửa, trán cửa và tượng thì làm bằng sa thạch."),
+        li("<strong>Bố cục.</strong> Quần thể thường đặt theo trục Đông - Tây. Đi vào qua gopura, rồi mandapa, rồi đến kalan trên trục chính; kosagrha nằm bên cạnh."),
+        li("Tháp vuông, nhiều tầng thu nhỏ dần, tượng trưng núi Meru, nơi thần ngự. Lòng tháp tối. Ở giữa đặt bệ yoni - linga, có rãnh thoát nước thiêng."),
+        li("<strong>Sáu phong cách</strong> (Trần Kỳ Phương, dẫn theo Nguyễn Thị Thu Thủy, 2017):"),
+        giu(0, 4),
+        li("<strong>Cụm tiêu biểu:</strong>"),
+        li2("Mỹ Sơn (Quảng Nam): khoảng 70 công trình, UNESCO công nhận di sản thế giới tháng 12/1999;"),
+        li2("tháp Bà Po Nagar (Nha Trang, xem chủ đề 13);"),
+        li2("Po Klaong Garai (Phan Rang): cuối thế kỷ XIII - đầu XIV, do vua Chế Mân dựng, di tích quốc gia đặc biệt năm 2016;"),
+        li2("Po Romé: thế kỷ XVII, ngôi tháp muộn nhất;"),
+        li2("Hòa Lai; Po Sah Inư (Phan Thiết); Po Dam (Tuy Phong); tháp Nhạn (Phú Yên)."),
+        li("<strong>Tượng thờ hôm nay.</strong> Ở Po Klaong Garai là <strong>mukhalinga</strong>, tức linga khắc mặt vua. Ở Po Romé là tượng vua nhiều tay trên yoni, đầu đội mũ ống kiểu mũ Fez của Islam (Trương Văn Món, 2023a, tr. 37)."),
+        li("Trên núi Chà Bang có một linga ba đoạn: vuông - bát giác - tròn, tức Brahma - Vishnu - Shiva. Nhưng dân gian lại đồng nhất nó với <strong>nữ thần Po Nai</strong> (Đổng Thành Danh &amp; Hoàng Văn Chung, 2022). Đây là ví dụ đẹp nhất của bản địa hóa."),
+        li("<strong>Ba loại nơi thờ</strong> (Trương Văn Món, 2023):"),
+        li2("tháp (bimong) ở vùng Ahiér, thờ Shiva và các anh hùng dân tộc;"),
+        li2("thánh đường (sang magik) ở vùng Awal, thờ Allah;"),
+        li2("đền làng (danaok), có ở hầu hết làng Chăm, thờ các thần Chăm ảnh hưởng Islam (Po Nai, Po Riyak, Po Haniim Par, Po Klaong Kasat)."),
+        li("Nói dễ hiểu, đền làng là “cầu nối” giữa tháp và thánh đường."),
+        li("Tháp chỉ mở cửa trong vài lễ lớn mỗi năm. Vì vậy, việc mở tháp Po Klaong Garai quanh năm cho du khách, và trình diễn lễ Rija Nagar trên tháp (Tết 2017), đã gây phản ứng mạnh trong cộng đồng (Quảng Đại Tuyên, 2022)."),
+      ],
+    },
+    {
+      h: "Hệ thống thần linh",
+      blocks: [
+        li("<strong>Thần Hindu</strong> trên bia và tượng: nhiều nhất là Shiva (dưới dạng linga), rồi đến Brahma, Vishnu, Gaṇeśa, Skanda, nữ thần Umā/Bhagavatī, bò Nandin, chim Garuḍa."),
+        li("<strong>Đổi tên khi bản địa hóa</strong> (Phan Quốc Anh, 2005). Chẳng hạn:"),
+        li2("đấng tạo hóa Brahma (nam) thành Po Ina Nagar (nữ);"),
+        li2("bò Nandin thành bò Kapil;"),
+        li2("Vāyu thành Po Yang Angin, Agni thành Yang Apui, Sūrya thành Po Atitiak."),
+        li("Trung tâm Nghiên cứu Văn hóa Chăm Ninh Thuận thống kê 116 vị thần chính được mời trong các lễ."),
+        li("<strong>Cách xếp truyền thống</strong> chia thần làm hai loại:"),
+        li2("yang klak, tức thần cũ: thần bản địa hoặc theo Ấn giáo, như Shiva, Po Ina Nagar, Po Klaong Garai, Po Romé;"),
+        li2("yang biruw, tức thần mới: Po Allah, Muhammad, Ali, Fatimah, Po Riyak, Po Tang Ahaok, Po Haniim Par."),
+        li("Trong lễ Rija Nagar có câu cửa miệng: “Tama yang klak, tabiak yang biruw”, nghĩa là ngày đầu cúng thần cũ, ngày sau cúng thần mới."),
+        li("<strong>Cách xếp của Đổng Thành Danh (2016)</strong> dựa vào nơi thờ và người chủ lễ, chia thành ba nhóm:"),
+        giu(1, 4),
+        li("Đổng Thành Danh (2016) còn chỉ ra hai xu hướng thờ thần. Thứ nhất là <strong>chuyển hóa</strong>: nhiên thần dần thành nhân thần. Thứ hai là <strong>kết tập</strong>: gom thêm thần mới qua giao lưu."),
+      ],
+    },
+  ],
+  chot: "Có thể nhớ cả chủ đề bằng một câu: tháp Chăm tượng trưng núi Meru, xây bằng gạch, cửa quay về hướng Đông; thần trong tháp là thần Ấn Độ đã đổi tên, thờ chung với thần bản địa và thần gốc Islam.",
+  nho: [
+    "Tháp Chăm (bimong, kalan) là mô hình <strong>núi thiêng Meru</strong>. Tháp xây bằng gạch nung, gần như không thấy mạch vữa. Cửa chính thường quay về <strong>hướng Đông</strong>.",
+    "Một quần thể gồm: <strong>kalan</strong> (tháp chính), <strong>gopura</strong> (tháp cổng), <strong>mandapa</strong> (tiền sảnh), <strong>kosagrha</strong> (tháp lửa hoặc kho).",
+    "6 phong cách: cổ (Mỹ Sơn E1) → Hòa Lai → Đồng Dương → Mỹ Sơn A1 → chuyển tiếp → muộn (Po Klaong Garai, Po Romé).",
+    "Ninh Thuận còn 3 trung tâm thờ cúng: tháp <strong>Po Klaong Garai</strong>, tháp <strong>Po Romé</strong>, đền <strong>Po Ina Nagar</strong> (Hữu Đức).",
+    "Thần Hindu (Shiva nhiều nhất) được giữ và đổi tên. Cách xếp truyền thống: <strong>yang klak</strong> (thần cũ) và <strong>yang biruw</strong> (thần mới). Đổng Thành Danh chia <strong>3 nhóm</strong>: nhiên thần, nhân thần bản địa, thần gốc Islam.",
+  ],
+};

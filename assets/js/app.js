@@ -112,16 +112,15 @@
     `<${tag} class="beat-h d-2"><span class="ring" aria-hidden="true"><i></i><i></i><i></i></span><span>${name}<span class="sub">${sub}</span></span></${tag}>`;
 
   const beatNav = () =>
-    `<nav class="beatnav" aria-label="Ba nhịp của bài"><button class="b-1" data-act="beat" data-t="chuyen"><span class="dot"></span>Chuyện</button><button class="b-2" data-act="beat" data-t="hieu"><span class="dot"></span>Hiểu</button><button class="b-3" data-act="beat" data-t="nho"><span class="dot"></span>Nhớ</button></nav>`;
+    `<nav class="beatnav" aria-label="Ba nhịp của bài"><button class="b-1" data-act="beat" data-t="chuyen"><span class="dot"></span>Vào đề</button><button class="b-2" data-act="beat" data-t="hieu"><span class="dot"></span>Hiểu</button><button class="b-3" data-act="beat" data-t="nho"><span class="dot"></span>Nhớ</button></nav>`;
 
   const beatBar = (label) =>
-    `<div class="beatbar" id="beatbar" aria-hidden="true"><div class="beatbar-in"><span class="bb-n">${label}</span><ol><li><button tabindex="-1" data-act="beat" data-t="chuyen" data-b="chuyen"><span class="dot"></span>Chuyện</button></li><li><button tabindex="-1" data-act="beat" data-t="hieu" data-b="hieu"><span class="dot"></span>Hiểu</button></li><li><button tabindex="-1" data-act="beat" data-t="nho" data-b="nho"><span class="dot"></span>Nhớ</button></li></ol></div><i class="bb-prog"></i></div>`;
+    `<div class="beatbar" id="beatbar" aria-hidden="true"><div class="beatbar-in"><span class="bb-n">${label}</span><ol><li><button tabindex="-1" data-act="beat" data-t="chuyen" data-b="chuyen"><span class="dot"></span>Vào đề</button></li><li><button tabindex="-1" data-act="beat" data-t="hieu" data-b="hieu"><span class="dot"></span>Hiểu</button></li><li><button tabindex="-1" data-act="beat" data-t="nho" data-b="nho"><span class="dot"></span>Nhớ</button></li></ol></div><i class="bb-prog"></i></div>`;
 
   const storyHTML = (s) => `
     <div class="beat" style="padding-top:var(--s-6)">
-      ${beatHead("Chuyện", "tình huống minh họa dẫn vào vấn đề")}
+      ${beatHead("Vào đề", "vấn đề là gì, gọi tên cho đúng")}
       <div class="story">${s.story.map((p) => `<p>${p}</p>`).join("")}</div>
-      <p class="prov">${I.note}Tình huống minh họa, chỉ dùng dữ kiện có trong bài ôn tập. Kiến thức để học và trả lời thi nằm ở phần Hiểu và Nhớ.</p>
       <div class="hook"><p class="hook-h">Câu hỏi đặt ra</p><p>${s.hook}</p></div>
     </div>`;
 
@@ -170,7 +169,7 @@
         `<g class="ly pre" data-i="1"><path class="body" d="M46 264V148H194V264Z" fill="${TOWER_COL[1]}"/><path d="M62 264V148M178 264V148M46 172H194M46 222H62M178 222H194" stroke="rgba(0,0,0,.28)" stroke-width="1.5" fill="none"/><path d="M98 264V208C98 190 107 179 120 170C133 179 142 190 142 208V264Z" fill="#1e1410"/></g>`,
         `<g class="ly pre" data-i="0"><path class="body" d="M58 148V126H182V148ZM74 126V106H166V126ZM90 106V88H150V106ZM104 88V74H136V74V88ZM112 74L120 38L128 74Z" fill="${TOWER_COL[0]}"/><path d="M108 137h24M114 116h12" stroke="#1e1410" stroke-width="3" stroke-linecap="round"/></g>`,
       ].join("");
-      return `<div class="tower"><svg viewBox="0 0 240 310" role="img" aria-label="Ngôi tháp ba lớp: móng, thân, chóp">${g}</svg><ul class="tw-list">${f.layers
+      return `<div class="tower"><svg viewBox="0 0 240 310" role="img" aria-label="Ba lớp: bản địa, Ấn Độ, Islam">${g}</svg><ul class="tw-list">${f.layers
         .map(
           (l, i) =>
             `<li><button data-i="${i}" aria-expanded="false"><span class="sw" style="background:${TOWER_COL[i]}"></span><span class="tw-k">${l.k}: ${l.name}<span>${l.when}</span></span><span class="tw-i">${l.items.join(", ")}</span></button></li>`
@@ -537,6 +536,7 @@
       isDone(n) ? `<br><span class="done-badge">${I.done}Đã học xong</span>` : ""
     }</span></div>
         <h1 class="d-2">${t.title}</h1>
+        ${t.moc ? `<p class="moc"><span>Mốc nhớ</span>${t.moc}</p>` : ""}
         <div class="exam"><p class="exam-h">Đề có thể hỏi</p><p>${t.danY.q}</p></div>
         ${beatNav()}
       </header>
@@ -547,6 +547,7 @@
       ${secIndex(t.sections)}
       ${figure(s.fig, ctx)}
       <div class="read">${t.sections.map((sec, i) => `<section class="sec" id="s-${i}">${sec.h ? `<h3 class="d-3">${sec.h}</h3>` : ""}${blocksHTML(sec.blocks)}</section>`).join("")}</div>
+      ${t.chot ? `<p class="chot">${t.chot}</p>` : ""}
     </div></section>
     <section class="f-xanh beat" id="nho" data-beat="nho"><div class="wrap">
       ${beatHead("Nhớ", "chốt điều cốt lõi, rồi tự kiểm tra")}
@@ -622,7 +623,7 @@
     return `<section class="f-do hero"><div class="wrap-wide hero-in">
       <div>
         <h1 class="d-1">Hindu giáo ở Việt Nam</h1>
-        <p class="lead">Người Chăm không nhận tôn giáo ngoại lai “nguyên bản” mà luôn cải biên cho hợp với văn hóa của mình. Mười bốn chủ đề, mỗi chủ đề đi qua ba nhịp: <strong>chuyện</strong> dẫn vào, <strong>hiểu</strong> vấn đề, <strong>nhớ</strong> điều cốt lõi.</p>
+        <p class="lead">Người Chăm không nhận tôn giáo ngoại lai “nguyên bản” mà luôn cải biên cho hợp với văn hóa của mình. Mười bốn chủ đề, mỗi chủ đề đi qua ba nhịp: <strong>vào đề</strong> nói thẳng vấn đề, <strong>hiểu</strong> từng ý, <strong>nhớ</strong> điều cốt lõi.</p>
         <div class="acts">${
           lastKey != null
             ? `<a class="btn btn-da" href="${last}">Học tiếp: ${labelOf(lastKey)[1]}${I.arrow}</a><a class="btn btn-vien" href="#/kiem-tra">Tự kiểm tra 50 câu</a>`
@@ -659,7 +660,9 @@
     </div></section>
     <section class="colophon"><div class="wrap-wide">
       <h2 class="d-3">Về trang ôn tập này</h2>
-      <p>Nội dung lấy từ bài ôn tập hoàn chỉnh môn Hindu giáo ở Việt Nam (${D.meta.term}), cập nhật ngày ${D.meta.updated}. “Thầy Món” trong bài là giảng viên ${D.meta.lecturer}. Phần Hiểu, Nhớ, 50 câu tự kiểm tra, thuật ngữ, niên biểu và tài liệu tham khảo lấy nguyên văn từ bài ôn, trừ ${D.hieuChinh.length} chỗ đã hiệu chỉnh sau khi đối chiếu với tài liệu môn học (liệt kê kèm căn cứ ở trang Tài liệu tham khảo). Thuật ngữ Phạn, Chăm giữ cách viết của bài ôn; chỉ chỗ nào bài ôn viết hai kiểu mới được thống nhất. Phần Chuyện đầu mỗi chủ đề là tình huống minh họa để dẫn vào bài: chỉ dùng dữ kiện có trong bài ôn, không gán lời nói hay việc làm hư cấu cho nhân vật lịch sử.</p>
+      <p>Nội dung lấy từ bài ôn tập hoàn chỉnh môn Hindu giáo ở Việt Nam (${D.meta.term}), cập nhật ngày ${D.meta.updated}. “Thầy Món” trong bài là giảng viên ${D.meta.lecturer}.</p>
+      <p>Chữ trong phần Vào đề, Hiểu, Nhớ được viết lại cho dễ đọc: câu ngắn hơn, thuật ngữ được giải thích ngay, mỗi chủ đề có một dòng mốc nhớ và một câu chốt. Dữ kiện, thuật ngữ và trích dẫn vẫn giữ đúng bài ôn; mỗi lần dựng trang, máy so bản viết lại với bản gốc để không rơi con số hay tên riêng nào. Các bảng, 50 câu tự kiểm tra, thuật ngữ, niên biểu và tài liệu tham khảo giữ như bài ôn.</p>
+      <p>Có ${D.hieuChinh.length} chỗ đã hiệu chỉnh sau khi đối chiếu với tài liệu môn học, liệt kê kèm căn cứ ở trang Tài liệu tham khảo. Thuật ngữ Phạn, Chăm giữ cách viết của bài ôn; chỉ chỗ nào bài ôn viết hai kiểu mới được thống nhất.</p>
       ${D.howto.filter((b) => b.t === "p" && /Về nguồn|Về địa danh/.test(strip(b.h))).map((b) => `<p>${b.h}</p>`).join("")}
       <p>Tiến độ học chỉ lưu trong trình duyệt trên máy này. <button class="btn btn-sm btn-vien" data-act="wipe" style="margin-left:.4rem">${I.reset}Xóa tiến độ</button></p>
     </div></section>`;

@@ -1,0 +1,86 @@
+import { p, li, li2, giu } from "./_h.mjs";
+
+export default {
+  moc: "Sống theo dòng mẹ - chết về dòng mẹ - tang lễ là sinh lại.",
+  sections: [
+    {
+      h: "Mẫu hệ",
+      blocks: [
+        li("Có thể hiểu mẫu hệ là con tính theo dòng mẹ. Nhà gái cưới chồng cho con, con trai về ở rể. Con gái út thừa kế, nuôi cha mẹ già, lo thờ cúng."),
+        li("Khi người chồng chết, nhà vợ lo tang. Sau đó họ trả 9 mảnh xương trán cho dòng họ bên chồng để nhập Kut (Bá Văn Quyến, 2013)."),
+        li("Mỗi dòng họ có vật thờ tổ “ciét atuw” và một tộc trưởng là đàn ông (Akaok gep). Vai trò người cậu được đề cao."),
+        li("Câu tục ngữ nói rõ điều này: “Còn sống thì tạo dựng của cải cho người dưng, chết mang xương cốt về cho mẹ” (Bá Minh Truyền, 2025)."),
+        li("Truyện “Mương Đực Mương Cái” thời Po Klaong Garai kể rằng phụ nữ đào mương xong trước, nên giành được quyền cư trú về phía mình."),
+        li("Cũng cần hiểu đúng: không nên viết “phụ nữ Chăm nắm mọi quyền”. Đổng Thành Danh (2017b) chỉ ra bên trong mẫu hệ vẫn có đặc tính phụ quyền. Đàn ông vẫn là chủ nhà, trưởng họ, nắm việc đối ngoại."),
+        li("<strong>Biến đổi.</strong> Con cái xưa theo họ mẹ, nay đều lấy họ cha. Gia đình nhỏ thay cho gia đình lớn (Bá Văn Quyến, 2013)."),
+      ],
+    },
+    {
+      h: "Sinh nở",
+      blocks: [
+        li("Các lễ thức Bàlamôn trước và sau sinh không còn. Chỉ còn tục bản địa Đông Nam Á: cúng mụ, nằm lửa, lễ trình tổ tiên, đeo dây bùa trừ tà “ikak tamrak” (Phan Quốc Anh, 2005)."),
+        li("Xưa sản phụ sinh trong chòi nhỏ ngoài nhà, một tuần sau mới vào nhà chính (Trương Văn Món, 2021)."),
+      ],
+    },
+    {
+      h: "Trưởng thành",
+      blocks: [
+        li("<strong>Chăm Ahiér</strong> gần như không có lễ trưởng thành đúng nghĩa. Khi con đến tuổi, gia đình làm lễ trình báo thần yang (ngap manuk ka yang) hoặc trình Po Allah (ngap pabaiy ka Po)."),
+        li("<strong>Chăm Awal</strong> có lễ <strong>Kareh</strong> cho nữ và <strong>Katat</strong> cho nam, khoảng 15 tuổi. Ở Chăm Bani, Katat chỉ làm tượng trưng, không cắt thật như Chăm Islam (Trương Văn Món, 2022)."),
+        li("Theo luật đạo, lễ làm vào ngày thứ Sáu. Từ 2008 được làm thêm vào ngày thứ Tư (Trương Văn Món, 2017)."),
+      ],
+    },
+    {
+      h: "Hôn nhân",
+      blocks: [
+        li("Theo mẫu hệ, nhà gái chủ động. Các bước dạm, hỏi, cưới mang tính bản địa. Mỗi bên có cha mẹ tinh thần đại diện, là người lớn tuổi, gia đình hạnh phúc."),
+        li("Sau cưới có tục <strong>“ba đêm cấm động phòng”</strong>. Phan Quốc Anh coi đây là tàn tích Bàlamôn, vì Bàlamôn coi tình dục là thiêng."),
+        li("Hôn nhân phải cùng tộc, cùng đạo. Người cùng dòng Kut (Ahiér) hoặc cùng dòng Gahul (Awal) không được lấy nhau."),
+        li("Năm 2008, Hội đồng Sư cả Bani cải tiến lễ cưới (Trương Văn Món, 2017):"),
+        li2("bỏ lễ “ra mắt cô dâu chú rể” kiểu người Kinh;"),
+        li2("cấm áo cưới Hàn Quốc;"),
+        li2("nhà gái sang nhà trai không quá 10 người;"),
+        li2("lễ vật giảm từ 250 nải chuối xuống 10-15 nải."),
+      ],
+    },
+    {
+      h: "Tang lễ Chăm Ahiér (trọng tâm)",
+      blocks: [
+        li("<strong>Trình tự</strong> (Vũ Thị Thu Hà &amp; Đổng Thành Danh, 2022; Trần Thị Thái, 2022):"),
+        li2("Thầy pháp (gru kaleng) làm lễ ban nước (laik aia), rồi tắm rửa (pamânei), rồi liệm (pambeng anguei)."),
+        li2("Thầy Gru Urang buộc dây vải thêu cánh sen quanh tay chân và ngực người chết (ikak talei seng). Dây này giống “lá phước” của Phật giáo."),
+        li2("Chôn tạm 2-3 năm, rồi bốc lên hỏa táng, gọi là “thiêu khô”. Chức sắc, nhất là Cả sư, thì được “thiêu tươi” ngay."),
+        li2("Hỏa táng do Po Adhia hoặc Po Bac cùng các Basaih cử hành. Hình bò Kapil vẽ trên đòn khiêng để chở hồn lên thiên đường."),
+        li2("Sau khi thiêu, lấy <strong>9 mảnh xương trán</strong>, mài cỡ đồng xu, bỏ vào <strong>hộp klaong</strong>."),
+        li2("Tiếp theo là các <strong>lễ giỗ (patrip)</strong>: patrip talang (ngay ngày thiêu), patrip bak bilan (đầy tháng), patrip klaoh thun (giáp năm), patrip palao, patrip talang tapuen (trước khi nhập Kut). Trong 30 ngày sau thiêu, tộc họ kiêng nhiều thứ."),
+        li2("<strong>Nhập Kut.</strong> Khi dòng họ gom đủ nhiều klaong, thường sau 10-20 năm, Po Adhia chủ trì đặt xương vào các hòn đá Kut. Xương được xếp theo giới tính, địa vị, chết tốt hay xấu. Kadhar hát lễ; Pajau khấn và múa."),
+        li("<strong>Ba loại đám thiêu:</strong>"),
+        li2("đám không cốt: cho người mất xác, dùng trái dừa thay hồn cốt;"),
+        li2("đám “hai thầy”: cho dân thường, không chiêng trống;"),
+        li2("đám “bốn thầy”: cho tu sĩ, quý tộc; có chiêng, trống, kèn saranai và bốn đàn kanhi khấn suốt bốn ngày đêm."),
+        li("<strong>Tang lễ như một lần sinh lại</strong> (Trương Văn Món, 2021). Nói dễ hiểu, bốn ngày tang lễ được dựng như một lần mẹ mang thai rồi sinh con:"),
+        giu(4, 8),
+        li("<strong>Chết tốt và chết xấu</strong> (Phan Quốc Anh, 2005). Chết tốt (mưtai sian) là chết ở nhà, toàn thây, đủ tuổi, có gia đình, cùng tộc cùng đạo; người chết tốt được nhập Kut chính. Chết xấu (mưtai phào) thì chỉ được Kut phụ bên ngoài."),
+        li("Kut có 3, 5, 7 hoặc 9 hòn đá, tùy dòng họ. Hòn lớn nhất (Po Di) tượng trưng Po Ina Nagar."),
+        li("<strong>Tục Kut không có ở Ấn Độ.</strong> Người Ấn rải tro xuống sông Hằng; sử Trung Hoa chép người Champa xưa cũng thả tro xuống sông. Về nguồn gốc Kut có hai ý kiến:"),
+        li2("thầy Món cho rằng kiểu mộ Kut ảnh hưởng mộ Islam ở Mã Lai, Java;"),
+        li2("Phan Quốc Anh coi Kut là “hiện tượng phái sinh”, gốc là thờ tổ tiên bản địa, theo truyền thuyết có từ thời vua Po Klaong Garai."),
+        li("<strong>Bốn lớp trong một đám tang</strong> (Trương Văn Món, 2021):"),
+        li2("bản địa: chôn, cúng cơm;"),
+        li2("Bàlamôn: Basaih, bò Nandin - Kapil, Homkar, hỏa thiêu;"),
+        li2("Islam: tu sĩ Acar, nhân vật Um Mưrup;"),
+        li2("Phật giáo: lá phước, luân hồi, ba cõi."),
+        li("<strong>So với Chăm Awal.</strong> Người Awal chôn ngay, không quá 24 giờ. Mộ đào sâu, mặt hướng Tây (về Mecca). Po Acar làm lễ (Padhi)."),
+        li("<strong>Biến đổi.</strong> Lễ tang rườm rà, tốn kém, nhưng không ai dám bỏ. Lý do là sợ người chết chưa “có nhà” sẽ về quấy. Quan niệm “chết xấu” cũng khiến người bệnh nặng ngại đi viện (Đổng Văn Dinh, 2021)."),
+      ],
+    },
+  ],
+  chot: "Có thể nhớ cả chủ đề bằng một câu: người Chăm Ahiér sống theo dòng mẹ và chết cũng về dòng mẹ; tang lễ giữ nhiều dấu Bàlamôn nhất vì do Basaih lo, nhưng Kut thì là sáng tạo riêng, không có ở Ấn Độ.",
+  nho: [
+    "Bối cảnh là <strong>mẫu hệ</strong>: nhà gái cưới chồng, chồng ở rể, con gái út giữ của, xương cốt nhập Kut dòng mẹ.",
+    "Lễ sinh, lễ trưởng thành, lễ cưới chủ yếu mang tính <strong>bản địa</strong>. Các lễ vòng đời Bàlamôn (lễ đeo dây thiêng...) <strong>đã mất</strong>.",
+    "<strong>Tang lễ</strong> giữ nhiều yếu tố Bàlamôn nhất. Trình tự: <strong>chôn tạm → hỏa táng → giữ 9 mảnh xương trán (hộp klaong) → các lễ giỗ patrip → nhập Kut</strong>.",
+    "Bốn ngày tang lễ được dựng như <strong>một lần thai nghén và sinh ra lại</strong> (tái sinh).",
+    "Chăm Awal thì khác: chôn ngay trong 24 giờ, mộ hướng Tây; trưởng thành bằng lễ Kareh (nữ), Katat (nam).",
+  ],
+};

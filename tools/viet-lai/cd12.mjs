@@ -1,0 +1,77 @@
+import { p, li, li2, giu } from "./_h.mjs";
+
+export default {
+  moc: "Từng xung đột - Po Romé dung hòa - Ahiér là chồng, Awal là vợ.",
+  sections: [
+    {
+      h: "Quan hệ Ahiér - Awal (Bani)",
+      blocks: [
+        li("<strong>Islam vào Champa.</strong> Theo sử Trung Hoa và hai bia mộ Hồi giáo thế kỷ XI ở Phan Rang, Islam có mặt ở Champa từ thế kỷ X, phổ biến thế kỷ XV-XVII."),
+        li("Hội thảo quốc tế ở Kuala Lumpur (2011) thống nhất Islam du nhập Champa vào thế kỷ XVI (dẫn theo Đổng Thành Danh, 2016). Cũng cần hiểu đúng: đó là thời điểm Islam thành tôn giáo của một bộ phận người Chăm. Còn tiếp xúc với Islam thì đã có từ thế kỷ X (Nguyễn Bình &amp; Đỗ Duy Hưng, 2022)."),
+        li("Islam đến theo hai đường: từ Ả Rập, Mã Lai bằng đường biển; từ Campuchia bằng đường bộ."),
+        li("<strong>Nguồn gốc tên gọi.</strong> Awal nghĩa là “trước”: những người theo Po Awluah trước thời Po Romé. Ahiér nghĩa là “sau”: những người theo sau (Đổng Thành Danh, 2020; Trương Văn Món, 2023)."),
+        li("<strong>Vua Po Romé</strong> (Trương Văn Món, 2023a, tr. 37-38) là nhân vật then chốt:"),
+        li2("ông gốc người Churu, làm vua nhờ lấy con gái vua Mah Taha (theo mẫu hệ);"),
+        li2("ông có tên Islam - Mã Lai là Po Cahya, được cúng trong lễ Rija; còn tên Po Romé là “tên cúng cơm” ở đền tháp Ahiér;"),
+        li2("ông có nhiều vợ, trong đó có công chúa Kelantan và hoàng hậu Bia Su Cih, người Bani làng Văn Lâm;"),
+        li2("khi còn sống, ông vào thánh đường phong chức cho tu sĩ Awal; khi chết, xác ông được đưa vào thánh đường làm lễ;"),
+        li2("tượng ông ở tháp tạc theo kiểu linga - mukha nhiều tay của Shiva, nhưng đầu đội mũ Fez của Islam;"),
+        li2("tháp Po Romé do một người Bani làng Văn Lâm trông coi."),
+        li("<strong>Các biểu hiện của cặp đôi</strong> (Trương Văn Món, 2023a, tr. 37-39). Đặt hai cột cạnh nhau, ta thấy mỗi bình diện đều có một nửa Ahiér và một nửa Awal:"),
+        giu(0, 4),
+        li("<strong>Cầu nối.</strong> Thầy Maduen và Gru Urang phục vụ cả hai cộng đồng. Chẳng hạn, bài cúng của Gru Urang cầu cả Shiva (“di ong nama sibai kayong”) lẫn Allah (“Illah po kau”)."),
+        li("<strong>Hội đồng tôn giáo chung</strong> “7 thánh đường 3 đền tháp” (Tajuh Halau Klau Bimong) có từ thời Po Romé. Hội đồng họp nhân lễ Suk Yeng, ba năm một lần. Năm 2006 và 2010, hội đồng tách làm hai."),
+        li("<strong>Phối hợp thực tế</strong> (Đổng Thành Danh, 2017a; Đổng Văn Dinh, 2021):"),
+        li2("lễ Rija Praong của Ahiér phải mời Acar khai kinh;"),
+        li2("lễ cầu đảo cửa biển (Palao Sah) có cả Basaih và Acar;"),
+        li2("mùa Ramawan, người Ahiér không làm hỏa táng, và còn dời cả lễ Rija Nagar."),
+        li("<strong>Truyện dân gian giải thích khác biệt</strong> (Đổng Thành Danh, 2020). Người Awal tốt bụng chôn một người chết bên đường, thật ra là thần giả dạng. Heo đào hố, dông mang nước rửa xác. Vì thế Awal được chôn cất tử tế và kiêng heo, dông."),
+        li("Còn người Ahiér chê xác hôi, nên phải làm lễ bên thi hài (hỏa táng), và phải nhờ bò Kapil chở về với tổ tiên. Vì thế Ahiér kiêng bò."),
+        li("<strong>Góc nhìn phản biện (điểm cộng).</strong> Đổng Thành Danh (2020) cho rằng cấu trúc Ahiér - Awal không “vốn có”. Theo ông, đó là một biểu tượng được kiến tạo, do nhu cầu xã hội và lịch sử: hòa giải hai cộng đồng sau xung đột."),
+        li("Ông lấy ví dụ: số 3 trên Homkar chỉ là 9 trừ 6, được “gán” cho Ahiér sau khi số 6 đã thuộc Awal."),
+      ],
+    },
+    {
+      h: "Chăm Bani so với Islam giáo (Trương Văn Món, 2023a, tr. 35-36)",
+      blocks: [
+        li("Bani theo nghĩa Ả Rập là “đứa con trai”. Nhưng người Chăm dùng từ này để chỉ “phái nữ - thuộc Awal”."),
+        li("Bani cũng làm lễ cắt tóc đặt tên, lễ cưới, đám tang, lễ Ramawan, nhưng theo kiểu Chăm. Họ vẫn thờ tổ tiên; thờ thần đất, trời, sông, biển; thờ các thần dân tộc (Po Ina Nagar, Po Klaong, Po Romé). Họ cũng làm lễ Rija và lễ nông nghiệp."),
+        li("Tín đồ Bani không cầu nguyện 5 lần/ngày. Chỉ tu sĩ Po Acar cầu nguyện Allah trong dịp Ramawan. Islam cấm rượu, nhưng Bani được dùng rượu khi cúng tế và trong ngày thường."),
+        li("Vì những khác biệt đó, Bani không có quan hệ với Chăm Islam Nam Bộ và các tổ chức Islam thế giới."),
+        li("Thầy nhấn mạnh: sự khác biệt ấy là kết quả của giao lưu, tiếp biến văn hóa, không phải do người Bani “không biết giáo lý Islam”. Vì thế không thể ghép Bani vào “Chăm Hồi giáo”."),
+        li("<strong>Số liệu Bani ở Bình Thuận</strong> (Nguyễn Bình &amp; Đỗ Duy Hưng, 2022): 20.058 tín đồ, bằng 52,5% dân số Chăm của tỉnh; 355 chức sắc; 18 cơ sở thờ tự, trong đó 10 thánh đường. Hội đồng Sư cả Hồi giáo Bani tỉnh có nhiệm kỳ 2021-2026."),
+      ],
+    },
+    {
+      h: "Chăm Islam",
+      blocks: [
+        li("Chăm Islam có khoảng 39.000 người. Riêng Nam Bộ (An Giang, Tây Ninh, TP.HCM, Đồng Nai...) có khoảng 36.600 người. Ở Ninh Thuận có nhóm Chăm Islam từ năm 1964. Cả nước có khoảng 58 thánh đường."),
+        li("Gốc của họ là người Chăm chạy sang Campuchia sau thế kỷ XV, rồi trở về An Giang thời Nguyễn."),
+        li("Chăm Islam có quan hệ bền chặt nhất với Mã Lai: đồng văn, đồng chủng, cùng chữ Jawi, có hôn nhân, sang Kelantan học đạo. Kế đến là Ả Rập, với khoảng 500 người hành hương Mecca từ 2001. Sau đó là Indonesia, Campuchia, Thái Lan (Trương Văn Món, 2023)."),
+      ],
+    },
+    {
+      h: "Quan hệ với các dân tộc khác",
+      blocks: [
+        li("Champa là quốc gia đa tộc người. Người Chăm ở đồng bằng ven biển; Raglai, Churu, Êđê, Jarai, Koho... ở cao nguyên. Họ sống bình đẳng, gắn bó (Trương Văn Món, 2023)."),
+        li("Chẳng hạn, vua Po Romé gốc Churu, vua Po War Palei gốc Raglai. Di tích Champa còn có ở Tây Nguyên: tháp Yang Prong (Đắk Lắk), Yang Mum (Gia Lai), thánh địa Cát Tiên (Lâm Đồng)."),
+        li("<strong>Người Raglai</strong> nắm giữ đồ gia bảo, kho tàng Champa. Theo truyền thuyết, người Chăm là anh cả, người Raglai là em út. Mà theo mẫu hệ, con út giữ của và lo thờ cúng."),
+        li("Vì vậy, trong lễ Katê, y trang nữ thần Po Ina Nagar được rước từ người Raglai (xã Phước Hà) về đền Hữu Đức (Báo Văn hóa, Katê 2026). Truyện công chúa Po Nai không chịu lấy chàng trai Raglai cũng phản ánh mối quan hệ này. Xưa, lá buông viết kinh phải mua của người Raglai."),
+        li("<strong>Quan hệ Chăm - Việt</strong> là tiếp biến hai chiều (Trương Văn Món, 2023):"),
+        li2("địa danh: Nha Trang &lt; Aia Trang, Phan Rang &lt; Panduranga, Phan Thiết &lt; Hamu Tathit;"),
+        li2("hôn nhân: lệnh cấm năm 1498 của vua Lê; người “Kinh cựu” ở Bình Thuận;"),
+        li2("kỹ thuật: cày, nước mắm, ghe bầu;"),
+        li2("tín ngưỡng: Thiên Y A Na;"),
+        li2("âm nhạc."),
+      ],
+    },
+  ],
+  chot: "Có thể nhớ cả chủ đề bằng một câu: Ahiér và Awal từng xung đột; vua Po Romé dung hòa họ thành một cặp nam - nữ, chung lịch, chung hội đồng, chung thầy cầu nối, nên người Chăm khác đạo mà ít xung đột.",
+  nho: [
+    "Ahiér và Awal <strong>ban đầu xung đột gay gắt</strong>, dấu vết còn trong <em>Akayet Um Mưrup</em>, <em>Ariya Cam - Bini</em>. Vua <strong>Po Romé (1627-1651)</strong> dung hòa họ thành cặp đôi: <strong>Awal = nữ/vợ, Ahiér = nam/chồng</strong>. Từ đó có “<strong>triết lý kép Ahiér - Awal</strong>”.",
+    "Cặp đôi có mặt ở mọi bình diện: triết lý Po Kuk, Homkar (3 - 6), thần kép, tu sĩ kép, trang phục kép, thầy dân gian làm cầu nối, lịch kép Sakawi, lễ kép Katê - Ramawan, nơi thờ kép, Hội đồng tôn giáo chung.",
+    "<strong>Chăm Bani khác Islam:</strong> không cầu nguyện 5 lần/ngày (chỉ Po Acar cầu trong tháng Ramawan), được dùng rượu, thờ tổ tiên và thần dân tộc. Vì thế Bani không có quan hệ với Chăm Islam Nam Bộ và các tổ chức Islam thế giới.",
+    "<strong>Chăm Islam</strong> có quan hệ bền chặt nhất với Mã Lai, rồi đến Ả Rập, Indonesia, Campuchia, Thái Lan.",
+    "<strong>Dân tộc khác:</strong> Champa đa tộc người; vua Po Romé gốc Churu; người Raglai giữ y trang và đồ gia bảo, tham gia lễ Katê.",
+  ],
+};
