@@ -228,6 +228,20 @@ for (const t of data.topics) {
 }
 if (canhBao) console.log("(Xem lại các chữ trên: dữ kiện bị rơi thì đưa lại; chỉ là chữ nối thì bỏ qua.)");
 
+// Mở bài, kết bài mẫu cho đề tự luận (tools/viet-lai/dan-bai.mjs)
+{
+  const DB = (await import(new URL("./viet-lai/dan-bai.mjs", import.meta.url).href)).default;
+  for (const t of data.topics) {
+    const x = DB[t.n];
+    if (!x || !x.mo || !x.ket) {
+      console.error("dan-bai.mjs: thiếu mở bài hoặc kết bài cho CĐ", t.n);
+      process.exit(1);
+    }
+    t.moBai = x.mo;
+    t.ketBai = x.ket;
+  }
+}
+
 // Viết lại dễ đọc các phần ngoài chủ đề (tools/viet-lai/khac.mjs)
 for (const [phan, a, b] of (await import(new URL("./viet-lai/khac.mjs", import.meta.url).href)).default) {
   const A = JSON.stringify(a).slice(1, -1);

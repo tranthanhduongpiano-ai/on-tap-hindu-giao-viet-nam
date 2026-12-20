@@ -16,7 +16,7 @@
 
   /* ---------- Lưu tiến độ trên máy ---------- */
   const KEY = "ontap-hindu-v1";
-  const fresh = () => ({ done: {}, last: null, quiz: {} });
+  const fresh = () => ({ done: {}, last: null, quiz: {}, essay: {}, draft: {} });
   let S = (() => {
     try {
       return Object.assign(fresh(), JSON.parse(localStorage.getItem(KEY)) || {});
@@ -57,6 +57,7 @@
     if (k === "a") return ["A", "Khung xương của môn học"];
     if (typeof k === "number") return [pad(k), ST.topics[k].short];
     return {
+      "luyen-de": ["Đề", "Luyện đề tự luận"],
       "kiem-tra": ["50", "Tự kiểm tra 50 câu"],
       "dem-truoc": ["E", "Đêm trước ngày thi"],
       the: ["48", "Thẻ thuật ngữ"],
@@ -136,6 +137,17 @@
           `<li><button class="qa-q" aria-expanded="false" data-act="qa"><span class="qa-n">${q.n}</span><span>${q.q}</span>${I.plus}</button><div class="qa-a"><div><p>${q.a}</p></div></div></li>`
       )
       .join("")}</ul>`;
+
+  /* Dàn bài tự luận: mở bài mẫu, các ý thân bài của bài ôn, kết bài mẫu */
+  const thanBai = (t) => t.danY.items.filter((x) => !/^(Mở|Kết):/.test(strip(x)));
+  const essayHTML = (t, chk) => `${chk ? "" : `<p class="outline-q">${t.danY.q}</p>`}
+      <div class="eb"><p class="eb-h">Mở bài</p><p>${t.moBai}</p></div>
+      <div class="eb"><p class="eb-h">Thân bài${chk ? " (đánh dấu ý bài của bạn đã có)" : ""}</p>${
+        chk
+          ? `<ul class="chk-list">${thanBai(t).map((x, i) => `<li><label class="chk"><input type="checkbox" data-i="${i}"${chk.includes(i) ? " checked" : ""}><span>${x}</span></label></li>`).join("")}</ul>`
+          : `<ul class="outline">${thanBai(t).map((x) => `<li>${x}</li>`).join("")}</ul>`
+      }</div>
+      <div class="eb"><p class="eb-h">Kết bài</p><p>${t.ketBai}</p></div>`;
 
   const finishHTML = (k, next) => {
     const d = isDone(k);
@@ -553,7 +565,7 @@
       ${beatHead("Nhớ", "chốt điều cốt lõi, rồi tự kiểm tra")}
       <div class="meo"><p class="meo-t">Mẹo nhớ ${meo.t}</p><p>${meo.b}</p></div>
       <div class="blk"><h3 class="d-4">Nhớ nhanh</h3><ol class="nho-list">${t.nho.map((x) => `<li><span>${x}</span></li>`).join("")}</ol></div>
-      <div class="blk"><h3 class="d-4">Dàn ý trả lời</h3><p class="outline-q">${t.danY.q}</p><ul class="outline">${t.danY.items.map((x) => `<li>${x}</li>`).join("")}</ul></div>
+      <div class="blk"><h3 class="d-4">Dàn bài tự luận</h3>${essayHTML(t)}<a class="btn btn-sm btn-vien" href="#/luyen-de/${n}">Luyện đề này, có bấm giờ${I.arrow}</a></div>
       ${qs.length ? `<div class="blk"><h3 class="d-4">Tự kiểm tra</h3>${qaHTML(qs)}</div>` : ""}
       <div class="blk readmore"><h3 class="d-4">Đọc thêm</h3><p>${s.docThem}</p></div>
       ${finishHTML(n, n < 14 ? n + 1 : "kiem-tra")}
@@ -623,11 +635,11 @@
     return `<section class="f-do hero"><div class="wrap-wide hero-in">
       <div>
         <h1 class="d-1">Hindu giáo ở Việt Nam</h1>
-        <p class="lead">Người Chăm không nhận tôn giáo ngoại lai “nguyên bản” mà luôn cải biên cho hợp với văn hóa của mình. Mười bốn chủ đề, mỗi chủ đề đi qua ba nhịp: <strong>vào đề</strong> nói thẳng vấn đề, <strong>hiểu</strong> từng ý, <strong>nhớ</strong> điều cốt lõi.</p>
+        <p class="lead">Người Chăm không nhận tôn giáo ngoại lai “nguyên bản” mà luôn cải biên cho hợp với văn hóa của mình. Mười bốn chủ đề, mỗi chủ đề đi qua ba nhịp: <strong>vào đề</strong> nói thẳng vấn đề, <strong>hiểu</strong> từng ý, <strong>nhớ</strong> điều cốt lõi. Môn thi tự luận, nên chủ đề nào cũng kết bằng một dàn bài mở - thân - kết.</p>
         <div class="acts">${
           lastKey != null
-            ? `<a class="btn btn-da" href="${last}">Học tiếp: ${labelOf(lastKey)[1]}${I.arrow}</a><a class="btn btn-vien" href="#/kiem-tra">Tự kiểm tra 50 câu</a>`
-            : `<a class="btn btn-da" href="#/a">Bắt đầu từ khung xương${I.arrow}</a><a class="btn btn-vien" href="#/kiem-tra">Tự kiểm tra 50 câu</a>`
+            ? `<a class="btn btn-da" href="${last}">Học tiếp: ${labelOf(lastKey)[1]}${I.arrow}</a><a class="btn btn-vien" href="#/luyen-de">Luyện đề tự luận</a>`
+            : `<a class="btn btn-da" href="#/a">Bắt đầu từ khung xương${I.arrow}</a><a class="btn btn-vien" href="#/luyen-de">Luyện đề tự luận</a>`
         }</div>
         ${doneN ? `<p class="resume">${I.done}<span>Đã học xong ${doneN}/${total} bài.</span></p>` : ""}
       </div>
@@ -648,7 +660,8 @@
       <h2 class="d-2" style="margin-bottom:var(--s-5)">Ôn và tra cứu</h2>
       <div class="tool-list">
         ${[
-          ["kiem-tra", "Tự kiểm tra 50 câu", "Tự trả lời, mở đáp án, tự chấm. Câu chưa nhớ được giữ lại để ôn tiếp."],
+          ["luyen-de", "Luyện đề tự luận", "14 đề có thể hỏi. Tự viết dàn ý có bấm giờ, rồi đối chiếu với dàn bài mở - thân - kết."],
+          ["kiem-tra", "Tự kiểm tra 50 câu", "Câu hỏi ngắn để kiểm dữ kiện trước khi viết bài: tự trả lời, mở đáp án, tự chấm."],
           ["the", "Thẻ thuật ngữ Chăm", "48 thẻ lật: Ahiér, Awal, Kut, klaong, patrip, Homkar và các thuật ngữ cần thuộc."],
           ["nien-bieu", "Niên biểu tổng hợp", "31 mốc, từ văn minh sông Ấn đến việc sáp nhập tỉnh năm 2025."],
           ["dem-truoc", "Đêm trước ngày thi", "Khung trả lời 6 bước, 12 con số phải thuộc, tóm tắt cả môn."],
@@ -750,6 +763,101 @@
     }><span class="sr">Câu sau</span>${I.arrow}</button></div></article>`;
   }
 
+  /* ---------- Trang: luyện đề tự luận ---------- */
+  const LD = { n: null, mins: 10, left: null, run: false, end: 0, iv: 0, open: false };
+  const esc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const ldStat = (n) => {
+    const r = S.essay[n];
+    return r ? `<span class="st ok">${r.ok.length}/${r.total} ý</span>` : `<span class="st">chưa luyện</span>`;
+  };
+  function essayView(n) {
+    const n0 = n || LD.n || (D.topics.find((t) => !S.essay[t.n]) || D.topics[0]).n;
+    if (n0 !== LD.n) Object.assign(LD, { open: false, left: null, run: false });
+    LD.n = n0;
+    return `<header class="f-do page-h"><div class="wrap">
+      <h1 class="d-2">Luyện đề tự luận</h1>
+      <p>Môn này thi tự luận. Mỗi lần luyện một đề: đọc đề, tự viết dàn ý hoặc cả bài trong thời gian đã chọn, rồi mở dàn bài để đối chiếu từng ý.</p>
+    </div></header>
+    <div class="wrap">
+      <div class="toolbar">
+        <label class="sr" for="ldsel">Chọn đề</label>
+        <select class="sel" id="ldsel">${D.topics.map((t) => `<option value="${t.n}"${t.n === LD.n ? " selected" : ""}>Đề ${t.n}. ${ST.topics[t.n].short}</option>`).join("")}</select>
+        <button class="btn btn-sm btn-vien" data-act="ldrand">${I.shuffle}Bốc đề ngẫu nhiên</button>
+        <label class="sr" for="ldmins">Thời gian</label>
+        <select class="sel" id="ldmins">${[0, 5, 10, 20, 30, 45].map((m) => `<option value="${m}"${m === LD.mins ? " selected" : ""}>${m ? m + " phút" : "Không bấm giờ"}</option>`).join("")}</select>
+      </div>
+      <p class="ld-tip">Gợi ý: khoảng 10 phút để lập dàn ý; 30 đến 45 phút nếu viết cả bài. Khi biết thời gian thi thật, hãy chọn theo đó.</p>
+      <div id="ld"></div>
+      <p class="sr" aria-live="polite" id="ldlive"></p>
+      <h2 class="d-3" style="margin:var(--s-7) 0 var(--s-4)">14 đề có thể hỏi</h2>
+      <ol class="ld-list">${D.topics.map((t) => `<li><a href="#/luyen-de/${t.n}"${t.n === LD.n ? ' aria-current="true"' : ""}><span class="ln">${t.n}</span><span class="lq">${t.danY.q}</span><span data-st="${t.n}">${ldStat(t.n)}</span></a></li>`).join("")}</ol>
+    </div>`;
+  }
+  const ldMs = () => (LD.left == null ? LD.mins * 60000 : LD.left);
+  const ldFmt = (ms) => {
+    const x = Math.max(0, Math.ceil(ms / 1000));
+    return pad(Math.floor(x / 60)) + ":" + pad(x % 60);
+  };
+  function ldClock() {
+    const c = $("#ldclock");
+    if (!c) return;
+    c.hidden = !LD.mins;
+    if (!LD.mins) return;
+    const ms = ldMs();
+    const full = LD.mins * 60000;
+    c.className = "clock" + (ms <= 0 ? " het" : "");
+    c.innerHTML = `<span class="t" role="timer">${ldFmt(ms)}</span>${
+      ms <= 0
+        ? `<span class="het-t">Hết giờ. Mở dàn bài để đối chiếu.</span>`
+        : LD.run
+        ? `<button class="btn btn-sm btn-vien" data-act="ldpause">Tạm dừng</button>`
+        : `<button class="btn btn-sm btn-muc" data-act="ldstart">${ms < full ? "Chạy tiếp" : "Bắt đầu bấm giờ"}</button>`
+    }${ms < full ? `<button class="btn btn-sm btn-vien" data-act="ldreset">${I.reset}Đặt lại</button>` : ""}`;
+  }
+  function ldTick() {
+    LD.left = LD.end - Date.now();
+    if (LD.left <= 0) {
+      LD.left = 0;
+      LD.run = false;
+      clearInterval(LD.iv);
+      ldClock();
+      $("#ldlive").textContent = "Hết giờ.";
+      return;
+    }
+    const t = $("#ldclock .t");
+    if (t) t.textContent = ldFmt(LD.left);
+  }
+  function ldStop() {
+    if (LD.run) LD.left = Math.max(0, LD.end - Date.now());
+    LD.run = false;
+    clearInterval(LD.iv);
+  }
+  function renderLD() {
+    const box = $("#ld");
+    if (!box) return;
+    const t = D.topics[LD.n - 1];
+    const rec = S.essay[t.n];
+    const total = thanBai(t).length;
+    box.innerHTML = `<article class="qcard ld-card"><div class="qcard-top"><span>Đề ${t.n}/14</span><a href="#/cd/${t.n}">Đọc lại chủ đề ${t.n}</a></div>
+      <div class="qcard-body">
+        <p class="qq">${t.danY.q}</p>
+        <div class="clock" id="ldclock"></div>
+        <label class="ld-lbl" for="lddraft">Bài làm của bạn (chỉ lưu trên máy này)</label>
+        <textarea id="lddraft" class="draft" rows="9" placeholder="Mở bài: ...&#10;Thân bài: ý 1, ý 2, ...&#10;Kết bài: ...">${esc(S.draft[t.n] || "")}</textarea>
+        ${
+          LD.open
+            ? `<div class="ld-key f-xanh" id="ldkey" tabindex="-1"><p class="ld-key-h">Dàn bài để đối chiếu</p>${essayHTML(t, rec ? rec.ok : [])}<p class="ld-score" aria-live="polite">Bài của bạn có <b id="ldgot">${rec ? rec.ok.length : 0}/${total}</b> ý thân bài. Mở bài, kết bài ở trên là bài mẫu: bạn viết bằng lời mình, miễn đủ ý.</p></div>`
+            : ""
+        }
+      </div>
+      <div class="qcard-acts">${
+        LD.open
+          ? `<button class="btn btn-muc" data-act="ldrand">${I.shuffle}Đề khác</button><button class="btn btn-vien" data-act="ldredo">${I.reset}Làm lại đề này</button>`
+          : `<button class="btn btn-muc" data-act="ldopen">${I.eye}Xem dàn bài để đối chiếu</button>`
+      }</div></article>`;
+    ldClock();
+  }
+
   /* ---------- Trang: thẻ thuật ngữ ---------- */
   let deck = D.glossary.map((r, i) => ({ t: r[0], m: r[1], i }));
   const cardHTML = (c) =>
@@ -792,6 +900,7 @@
     <div class="wrap night">
       <h2 class="d-3" style="margin-bottom:var(--s-4)">Khung trả lời mọi câu</h2>
       <ol class="frame6">${steps.map((x) => `<li><span>${x}</span></li>`).join("")}</ol>
+      <p class="night-go"><a class="btn btn-muc" href="#/luyen-de">Luyện đề tự luận theo khung này${I.arrow}</a></p>
       <div class="plate"><h2 class="pl-t">12 con số phải thuộc</h2><p class="pl-sub">Nhìn con số, nói ra nó gắn với sự kiện nào, rồi lật thẻ.</p><ul class="nums">${ST.numbers
         .map((x) => `<li class="card"><button aria-pressed="false" data-act="flip"><span class="fc front"><b class="num">${x.n}</b><small>Chạm để lật</small></span><span class="fc back"><small>${x.n}</small><span>${x.a}</span></span></button></li>`)
         .join("")}</ul></div>
@@ -833,7 +942,7 @@
       ${last != null && S.last !== cur ? `<a class="toc-flag" href="${S.last}" style="display:block">${I.flag} Bạn dừng ở: ${labelOf(last)[1]}</a>` : ""}
       <p class="toc-group">Bắt đầu</p><ul><li><a href="#/"${cur === "#/" ? ' aria-current="page"' : ""}><span class="t-n">·</span><span>Trang đầu, lịch ôn</span></a></li>${row("a")}</ul>
       <p class="toc-group">14 chủ đề</p><ol>${Array.from({ length: 14 }, (_, i) => row(i + 1)).join("")}</ol>
-      <p class="toc-group">Ôn và tra cứu</p><ul>${["kiem-tra", "the", "nien-bieu", "dem-truoc", "nguon"].map(row).join("")}</ul>`;
+      <p class="toc-group">Ôn và tra cứu</p><ul>${["luyen-de", "kiem-tra", "the", "nien-bieu", "dem-truoc", "nguon"].map(row).join("")}</ul>`;
   }
   const setMenu = (open) => {
     const wide = matchMedia("(min-width:1180px)").matches;
@@ -855,8 +964,9 @@
     const p = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
     if (!p.length) return { v: "home", r: "#/" };
     if (p[0] === "a") return { v: "a", r: "#/a" };
+    if (p[0] === "luyen-de") return { v: "luyen-de", n: +p[1] >= 1 && +p[1] <= 14 ? +p[1] : null, r: "#/luyen-de" };
     if (p[0] === "cd" && +p[1] >= 1 && +p[1] <= 14) return { v: "topic", n: +p[1], r: "#/cd/" + +p[1] };
-    if (["kiem-tra", "the", "nien-bieu", "dem-truoc", "nguon"].includes(p[0])) return { v: p[0], r: "#/" + p[0] };
+    if (["luyen-de", "kiem-tra", "the", "nien-bieu", "dem-truoc", "nguon"].includes(p[0])) return { v: p[0], r: "#/" + p[0] };
     return { v: "404", r: location.hash };
   }
   function keyOfRoute(r) {
@@ -864,7 +974,7 @@
     const m = r && r.match(/^#\/cd\/(\d+)$/);
     if (m) return +m[1];
     const k = r && r.replace(/^#\//, "");
-    return ["kiem-tra", "the", "nien-bieu", "dem-truoc", "nguon"].includes(k) ? k : null;
+    return ["luyen-de", "kiem-tra", "the", "nien-bieu", "dem-truoc", "nguon"].includes(k) ? k : null;
   }
 
   let cleanups = [];
@@ -877,6 +987,7 @@
       home: homeView,
       a: partAView,
       topic: () => topicView(r.n),
+      "luyen-de": () => essayView(r.n),
       "kiem-tra": quizView,
       the: glossView,
       "nien-bieu": timelineView,
@@ -923,6 +1034,34 @@
       });
     }
     if (r.v === "the") $("#gq").addEventListener("input", renderDeck);
+    if (r.v === "luyen-de") {
+      renderLD();
+      $("#ldsel").addEventListener("change", (e) => (location.hash = "#/luyen-de/" + e.target.value));
+      $("#ldmins").addEventListener("change", (e) => {
+        ldStop();
+        LD.mins = +e.target.value;
+        LD.left = null;
+        ldClock();
+      });
+      const box = $("#ld");
+      box.addEventListener("input", (e) => {
+        if (e.target.id !== "lddraft") return;
+        S.draft[LD.n] = e.target.value;
+        if (!e.target.value) delete S.draft[LD.n];
+        save();
+      });
+      box.addEventListener("change", (e) => {
+        if (!e.target.matches("input[data-i]")) return;
+        const t = D.topics[LD.n - 1];
+        const ok = $$("input[data-i]", box).filter((x) => x.checked).map((x) => +x.dataset.i);
+        S.essay[LD.n] = { ok, total: thanBai(t).length };
+        save();
+        $("#ldgot").textContent = ok.length + "/" + thanBai(t).length;
+        const st = $(`[data-st="${LD.n}"]`);
+        if (st) st.innerHTML = ldStat(LD.n);
+      });
+      cleanups.push(() => ldStop());
+    }
     const bar = $("#beatbar");
     if (bar) {
       const op = $(".opener", main);
@@ -1063,8 +1202,44 @@
         QZ.open = false;
         renderQuiz(true);
       }
+    } else if (a === "ldrand") {
+      const pool = D.topics.map((t) => t.n).filter((n) => n !== LD.n);
+      location.hash = "#/luyen-de/" + pool[Math.floor(Math.random() * pool.length)];
+    } else if (a === "ldstart") {
+      LD.end = Date.now() + ldMs();
+      LD.run = true;
+      clearInterval(LD.iv);
+      LD.iv = setInterval(ldTick, 250);
+      ldClock();
+      $("[data-act=ldpause]")?.focus();
+    } else if (a === "ldpause") {
+      ldStop();
+      ldClock();
+      $("[data-act=ldstart]")?.focus();
+    } else if (a === "ldreset") {
+      ldStop();
+      LD.left = null;
+      ldClock();
+      $("[data-act=ldstart]")?.focus();
+    } else if (a === "ldopen") {
+      ldStop();
+      LD.open = true;
+      renderLD();
+      $("#ldkey")?.focus();
+    } else if (a === "ldredo") {
+      if (confirm("Xóa bài làm và kết quả đối chiếu của đề này để làm lại?")) {
+        delete S.draft[LD.n];
+        delete S.essay[LD.n];
+        save();
+        ldStop();
+        Object.assign(LD, { open: false, left: null });
+        renderLD();
+        const st = $(`[data-st="${LD.n}"]`);
+        if (st) st.innerHTML = ldStat(LD.n);
+        $("#lddraft")?.focus();
+      }
     } else if (a === "wipe") {
-      if (confirm("Xóa toàn bộ tiến độ học (bài đã học, kết quả tự kiểm tra) trên máy này?")) {
+      if (confirm("Xóa toàn bộ tiến độ học (bài đã học, kết quả tự kiểm tra, bài luyện đề) trên máy này?")) {
         S = fresh();
         save();
         render();

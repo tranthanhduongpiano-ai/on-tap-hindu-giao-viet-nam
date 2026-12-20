@@ -267,7 +267,7 @@ window.STORIES = {
     { d: 2, label: "Ngày 2", items: [4, 5, 6] },
     { d: 3, label: "Ngày 3", items: [7, 8, 9, 10] },
     { d: 4, label: "Ngày 4", items: [11, 12, 13, 14] },
-    { d: 5, label: "Ngày 5", items: ["kiem-tra", "dem-truoc"], note: "Làm hết 50 câu, xem lại những câu sai, rồi đọc phần tóm tắt đêm trước ngày thi." },
+    { d: 5, label: "Ngày 5", items: ["luyen-de", "kiem-tra", "dem-truoc"], note: "Luyện vài đề tự luận có bấm giờ, làm hết 50 câu ngắn để kiểm dữ kiện, xem lại những câu sai, rồi đọc phần tóm tắt đêm trước ngày thi." },
   ],
   numbers: [
     { n: "78", a: "Năm 1 Saka = năm 78 SCN. Đổi năm Saka sang Dương lịch thì cộng 78." },
