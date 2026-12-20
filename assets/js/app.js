@@ -635,7 +635,7 @@
     return `<section class="f-do hero"><div class="wrap-wide hero-in">
       <div>
         <h1 class="d-1">Hindu giáo ở Việt Nam</h1>
-        <p class="lead">Người Chăm không nhận tôn giáo ngoại lai “nguyên bản” mà luôn cải biên cho hợp với văn hóa của mình. Mười bốn chủ đề, mỗi chủ đề đi qua ba nhịp: <strong>vào đề</strong> nói thẳng vấn đề, <strong>hiểu</strong> từng ý, <strong>nhớ</strong> điều cốt lõi. Môn thi tự luận, nên chủ đề nào cũng kết bằng một dàn bài mở - thân - kết.</p>
+        <p class="lead">Người Chăm không nhận tôn giáo ngoại lai “nguyên bản” mà luôn cải biên cho hợp với văn hóa của mình. Mười bốn chủ đề, mỗi chủ đề đi qua ba nhịp: <strong>vào đề</strong> nói thẳng vấn đề, <strong>hiểu</strong> từng ý, <strong>nhớ</strong> điều cốt lõi. Môn thi tự luận trong 60 phút, nên chủ đề nào cũng kết bằng một dàn bài mở - thân - kết.</p>
         <div class="acts">${
           lastKey != null
             ? `<a class="btn btn-da" href="${last}">Học tiếp: ${labelOf(lastKey)[1]}${I.arrow}</a><a class="btn btn-vien" href="#/luyen-de">Luyện đề tự luận</a>`
@@ -764,7 +764,7 @@
   }
 
   /* ---------- Trang: luyện đề tự luận ---------- */
-  const LD = { n: null, mins: 10, left: null, run: false, end: 0, iv: 0, open: false };
+  const LD = { n: null, mins: 60, left: null, run: false, end: 0, iv: 0, open: false };
   const esc = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   const ldStat = (n) => {
     const r = S.essay[n];
@@ -776,7 +776,7 @@
     LD.n = n0;
     return `<header class="f-do page-h"><div class="wrap">
       <h1 class="d-2">Luyện đề tự luận</h1>
-      <p>Môn này thi tự luận. Mỗi lần luyện một đề: đọc đề, tự viết dàn ý hoặc cả bài trong thời gian đã chọn, rồi mở dàn bài để đối chiếu từng ý.</p>
+      <p>Môn này thi tự luận, làm bài trong 60 phút. Mỗi lần luyện một đề: đọc đề, tự viết dàn ý hoặc cả bài trong thời gian đã chọn, rồi mở dàn bài để đối chiếu từng ý.</p>
     </div></header>
     <div class="wrap">
       <div class="toolbar">
@@ -784,9 +784,9 @@
         <select class="sel" id="ldsel">${D.topics.map((t) => `<option value="${t.n}"${t.n === LD.n ? " selected" : ""}>Đề ${t.n}. ${ST.topics[t.n].short}</option>`).join("")}</select>
         <button class="btn btn-sm btn-vien" data-act="ldrand">${I.shuffle}Bốc đề ngẫu nhiên</button>
         <label class="sr" for="ldmins">Thời gian</label>
-        <select class="sel" id="ldmins">${[0, 5, 10, 20, 30, 45].map((m) => `<option value="${m}"${m === LD.mins ? " selected" : ""}>${m ? m + " phút" : "Không bấm giờ"}</option>`).join("")}</select>
+        <select class="sel" id="ldmins">${[0, 10, 20, 30, 45, 60].map((m) => `<option value="${m}"${m === LD.mins ? " selected" : ""}>${m ? m + " phút" + (m === 60 ? " (bằng giờ thi)" : "") : "Không bấm giờ"}</option>`).join("")}</select>
       </div>
-      <p class="ld-tip">Gợi ý: khoảng 10 phút để lập dàn ý; 30 đến 45 phút nếu viết cả bài. Khi biết thời gian thi thật, hãy chọn theo đó.</p>
+      <p class="ld-tip">Giờ thi thật là 60 phút. Nên dành 5 đến 10 phút đầu để lập dàn ý rồi mới viết. Nếu đề có hai câu, mỗi câu khoảng 30 phút. Chỉ muốn tập lập dàn ý thì chọn 10 phút.</p>
       <div id="ld"></div>
       <p class="sr" aria-live="polite" id="ldlive"></p>
       <h2 class="d-3" style="margin:var(--s-7) 0 var(--s-4)">14 đề có thể hỏi</h2>
@@ -895,7 +895,7 @@
     const lis = D.partE.filter((b) => b.t === "li");
     return `<header class="f-muc page-h"><div class="wrap">
       <h1 class="d-2">Đêm trước ngày thi</h1>
-      <p>Phần E của bài ôn: tóm tắt cả môn để đọc đêm trước và sáng hôm thi.</p>
+      <p>Phần E của bài ôn: tóm tắt cả môn để đọc đêm trước và sáng hôm thi. Bài thi tự luận, làm trong 60 phút.</p>
     </div></header>
     <div class="wrap night">
       <h2 class="d-3" style="margin-bottom:var(--s-4)">Khung trả lời mọi câu</h2>
